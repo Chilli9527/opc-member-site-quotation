@@ -28,6 +28,7 @@
     -webkit-font-smoothing:antialiased;
   }
   .wrap{max-width:1040px;margin:0 auto;padding:0 22px;}
+
   .sheetwrap{padding:22px 0;}
   .sheet{
     position:relative;
@@ -43,6 +44,7 @@
   h2{font-size:clamp(23px,3.4vw,33px);font-weight:700;line-height:1.2;margin:8px 0 6px;color:var(--ink);}
   h2 em,h1 em{font-style:italic;color:var(--accent);}
   .lead{color:var(--ink2);font-size:15.5px;max-width:760px;margin-bottom:20px;}
+
   nav{position:sticky;top:0;z-index:60;background:var(--paper),var(--page);
       box-shadow:0 1px 0 rgb(74 44 34 / .5),0 10px 16px rgb(20 12 7 / .45);}
   nav .wrap{display:flex;align-items:center;justify-content:space-between;height:56px;}
@@ -53,6 +55,7 @@
           transition:transform .08s,box-shadow .08s;}
   .navbtn:hover{transform:translateY(-1px);}
   .navbtn:active{transform:translate(1px,2px);box-shadow:var(--cut),1px 1px 1px rgb(74 44 34 / .45);}
+
   .pbtn{display:inline-block;font:600 15px Georgia,'Noto Serif TC',serif;letter-spacing:.06em;color:var(--ink);
         background:var(--paper),var(--page2);padding:13px 24px;border-radius:3px 4px 3px 5px;
         text-decoration:none;box-shadow:var(--cut),1px 2px 0 var(--edge),var(--contact),var(--cast);
@@ -61,6 +64,7 @@
   .pbtn:active{transform:translate(1px,2px);box-shadow:var(--cut),1px 1px 1px rgb(74 44 34 / .45);}
   .pbtn.primary{background:var(--paper),var(--accent);color:var(--core);}
   .pbtn:focus-visible{outline:2px dashed var(--ink);outline-offset:3px;}
+
   .hero-sheet{padding:48px 44px 40px;}
   .hero-sheet h1{font-size:clamp(36px,6.4vw,64px);line-height:1.08;font-weight:700;letter-spacing:-.01em;margin:14px 0 16px;}
   .hero-sheet .sub{font-size:clamp(15.5px,2.1vw,19px);color:var(--ink2);max-width:760px;}
@@ -72,6 +76,7 @@
   .tape{display:inline-block;background:rgba(217,164,65,.55);color:#4a2f1c;font-size:11px;font-weight:700;
         letter-spacing:.12em;text-transform:uppercase;padding:3px 12px;transform:rotate(-1.2deg);
         box-shadow:0 1px 2px rgb(74 44 34 / .25);}
+
   .ytcard{position:relative;display:block;border-radius:3px;overflow:hidden;background:#1a0f09;
           box-shadow:var(--cut),1px 2px 0 var(--edge),var(--contact),var(--cast);}
   .ytcard img{display:block;width:100%;height:auto;}
@@ -81,18 +86,26 @@
   .ytcard .ytgo{position:absolute;left:14px;bottom:14px;background:rgba(42,26,18,.85);color:var(--core);
         font-size:13px;padding:6px 12px;border-radius:2px;letter-spacing:.04em;}
   .ytcard:hover .ytplay{background:var(--accent2);}
+
   .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:18px 0 22px;}
   .stat{background:var(--paper),var(--page2);border-radius:3px 5px 3px 5px;padding:20px 16px;text-align:center;
         box-shadow:var(--cut),1px 2px 0 var(--edge),var(--contact),6px 8px 12px rgb(74 44 34 / .18);}
   .stat b{display:block;font-size:clamp(30px,5vw,44px);font-style:italic;font-weight:700;color:var(--accent);line-height:1;}
   .stat span{font-size:13px;color:var(--ink2);}
-  .dept{display:grid;grid-template-columns:190px 1fr;gap:16px;padding:14px 0;border-top:1px dashed rgb(90 58 40 / .35);}
-  .dept:first-child{border-top:0;}
-  .dept h3{font-size:15px;font-weight:700;color:var(--ink);}
-  .dept h3 small{display:block;font-size:11px;letter-spacing:.1em;color:var(--ink3);font-weight:600;margin-top:2px;}
-  .roles{display:flex;flex-wrap:wrap;gap:7px;}
-  .role{font-size:12.5px;padding:4px 10px;border-radius:2px;background:rgba(90,58,40,.07);
-        box-shadow:inset 0 0 0 1px rgb(90 58 40 / .28);color:var(--ink2);}
+
+  .empdept{margin-top:22px;}
+  .empdept h3{font-size:16px;font-weight:700;color:var(--ink);padding-bottom:6px;border-bottom:1px dashed rgb(90 58 40 / .4);}
+  .empdept h3 small{font-size:11px;letter-spacing:.12em;color:var(--ink3);font-weight:600;margin-left:8px;text-transform:uppercase;}
+  .emplist{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px;}
+  .emp{background:var(--paper),var(--page2);border-radius:3px 5px 3px 5px;padding:12px 14px;min-width:0;
+       box-shadow:var(--cut),1px 2px 0 var(--edge),2px 3px 4px rgb(74 44 34 / .2);}
+  .emp .nm{display:block;margin-bottom:4px;}
+  .emp .nm b{font-size:15px;font-weight:700;color:#3f2716;}
+  .emp .nm span{display:block;font-size:11.5px;color:var(--ink3);line-height:1.45;margin-top:1px;}
+  .emp .q{font-size:13px;color:var(--ink2);font-style:italic;margin:4px 0;line-height:1.5;}
+  .emp .d{font-size:12px;color:var(--ink3);line-height:1.5;}
+  .emp .d b{color:var(--ink2);font-weight:600;}
+
   .plans{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px;}
   .plan{position:relative;background:var(--paper),var(--page2);border-radius:4px 6px 5px 7px;padding:28px 24px;
         box-shadow:var(--cut),1px 2px 0 var(--edge),var(--contact),var(--cast);}
@@ -106,6 +119,7 @@
   .plan ul{list-style:none;margin-top:12px;}
   .plan li{font-size:13.5px;color:var(--ink2);padding:4px 0 4px 18px;position:relative;}
   .plan li:before{content:"";position:absolute;left:0;top:11px;width:6px;height:6px;border-radius:50%;background:var(--accent);}
+
   .psheet-k{font-size:11px;letter-spacing:.18em;text-transform:uppercase;font-weight:600;color:var(--ink3);}
   .pfunnel{display:flex;flex-direction:column;align-items:center;gap:12px;margin-top:18px;}
   .ptier{position:relative;display:flex;align-items:center;gap:14px;background:var(--paper),var(--page2);
@@ -123,6 +137,7 @@
   .ptag{font-size:11px;font-weight:700;letter-spacing:.08em;color:var(--accent);
         background:rgba(164,81,47,.12);border:1px solid rgba(164,81,47,.3);border-radius:2px;padding:2px 9px;white-space:nowrap;}
   .pfoot{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;margin-top:24px;}
+
   .stories{display:grid;grid-template-columns:repeat(2,1fr);gap:26px;margin-top:18px;align-items:start;}
   .shot{position:relative;margin:0;background:var(--page2);padding:10px 10px 12px;border-radius:2px;
         box-shadow:var(--cut),1px 2px 0 var(--edge),var(--contact),8px 10px 16px rgb(74 44 34 / .25);
@@ -132,6 +147,7 @@
   .shot:before{content:"";position:absolute;top:-9px;left:50%;width:72px;height:20px;
                transform:translateX(-50%) rotate(-2deg);background:rgba(217,164,65,.55);
                box-shadow:0 1px 2px rgb(74 44 34 / .25);}
+
   .form-box{max-width:620px;}
   .form-box h3{font-size:24px;font-weight:700;margin-bottom:4px;}
   .form-box p.fs{font-size:14px;color:var(--ink2);margin-bottom:18px;}
@@ -143,6 +159,7 @@
   .field input:focus{box-shadow:inset 0 1px 3px rgb(74 44 34 / .3),0 0 0 2px var(--accent);}
   .form-box button{width:100%;margin-top:6px;font-size:16px;padding:15px;}
   .form-note{font-size:12px;color:var(--ink3);margin-top:10px;}
+
   details{background:var(--paper),var(--page2);border-radius:3px 5px 4px 6px;margin-bottom:10px;
           box-shadow:var(--cut),1px 2px 0 var(--edge),var(--contact),4px 6px 10px rgb(74 44 34 / .16);}
   summary{cursor:pointer;list-style:none;padding:14px 18px;font-weight:700;font-size:15.5px;color:var(--ink);}
@@ -150,13 +167,15 @@
   summary:before{content:"＋ ";color:var(--accent);font-weight:700;}
   details[open] summary:before{content:"－ ";}
   details p{padding:0 18px 15px;font-size:14px;color:var(--ink2);}
+
   footer{padding:44px 0 56px;text-align:center;color:rgba(239,224,194,.72);font-size:12.5px;}
   footer a{color:rgba(255,202,120,.9);}
+
   @media(max-width:720px){
     .sheet{padding:28px 20px 24px;}
     .hero-sheet{padding:32px 22px 28px;}
     .stats{grid-template-columns:1fr;}
-    .dept{grid-template-columns:1fr;gap:8px;}
+    .emplist{grid-template-columns:1fr;}
     .plans{grid-template-columns:1fr;}
     .stories{grid-template-columns:1fr;}
     .pt1{width:100%;} .pt2{width:93%;} .pt3{width:86%;} .pt4{width:78%;}
@@ -167,12 +186,14 @@
 </style>
 </head>
 <body>
+
 <nav>
   <div class="wrap">
     <div class="brand">AI Lion · OPC</div>
     <a class="navbtn" href="#signup">報名免費講座</a>
   </div>
 </nav>
+
 <main>
   <div class="wrap sheetwrap deckled">
     <div class="sheet hero-sheet">
@@ -190,6 +211,7 @@
       <p class="note" style="margin-top:14px">線上 Zoom · 每週三晚 8:00 ／ 線下限額場 · 名額有限</p>
     </div>
   </div>
+
   <div class="wrap sheetwrap deckled">
     <div class="sheet" id="video">
       <div class="k">System Demo</div>
@@ -203,28 +225,155 @@
       <p class="note" style="margin-top:10px">影片連結：<a href="https://youtu.be/T8NwaAZzMiM" target="_blank" rel="noopener">https://youtu.be/T8NwaAZzMiM</a></p>
     </div>
   </div>
+
   <div class="wrap sheetwrap deckled">
     <div class="sheet">
       <div class="k">The System</div>
-      <h2>22 個 AI 員工、10+ 條流水線</h2>
+      <h2>22 個 AI 員工：逐個講清可以做咩</h2>
       <div class="stats">
         <div class="stat"><b>22</b><span>個 AI 員工（有崗位、有分工）</span></div>
         <div class="stat"><b>10+</b><span>條流水線（一叫就自動跑）</span></div>
         <div class="stat"><b>5</b><span>個部門（4 部門＋總部）</span></div>
       </div>
-      <div class="dept"><h3>內容生產<small>MARKETING · 10 個</small></h3>
-        <div class="roles"><span class="role">剪片</span><span class="role">口播</span><span class="role">數字人</span><span class="role">短視頻</span><span class="role">普通話版</span><span class="role">PPT 簡報</span><span class="role">做圖／海報</span><span class="role">Seminar 文案</span><span class="role">頻道影片</span><span class="role">節慶影片</span></div></div>
-      <div class="dept"><h3>客戶與發佈<small>SALES · 3 個</small></h3>
-        <div class="roles"><span class="role">搵客 Email</span><span class="role">多渠道發佈</span><span class="role">圖文發佈</span></div></div>
-      <div class="dept"><h3>技術<small>IT · 3 個</small></h3>
-        <div class="roles"><span class="role">技術支援</span><span class="role">介面調整</span><span class="role">雲端管理</span></div></div>
-      <div class="dept"><h3>財務<small>FINANCE · 3 個</small></h3>
-        <div class="roles"><span class="role">會計記帳</span><span class="role">定價</span><span class="role">報價</span></div></div>
-      <div class="dept"><h3>總部<small>HQ · 3 個</small></h3>
-        <div class="roles"><span class="role">統籌派工</span><span class="role">秘書／HR</span><span class="role">需求逼問</span></div></div>
+      <div class="empdept">
+        <h3>內容生產<small>MARKETING · 10 個</small></h3>
+        <div class="emplist">
+        <div class="emp">
+          <div class="nm"><b>剪片</b><span>剪接、清 dead air、字幕、配樂、出片（Palmier Pro）</span></div>
+          <div class="q">「幫我剪條 10 分鐘片，清走停頓同口水，加字幕同配樂」</div>
+          <div class="d"><b>交出：</b>成片 mp4、SRT 字幕、時長／聲畫對齊驗收結果</div>
+        </div>
+        <div class="emp">
+          <div class="nm"><b>口播</b><span>口播稿、TTS 配音、Lipsync 出片</span></div>
+          <div class="q">「將呢段稿做成粵語口播片」</div>
+          <div class="d"><b>交出：</b>口播 mp4（嘴型對好）、配音 mp3、比例／時長驗收結果</div>
+        </div>
+        <div class="emp">
+          <div class="nm"><b>數字人</b><span>9:16 粵語數字人口播廣告：首幀、短片、對嘴</span></div>
+          <div class="q">「用主角圖＋產品圖，做一條 12 秒內粵語口播廣告」</div>
+          <div class="d"><b>交出：</b>9:16 成片、首幀圖、成本報價、交付檢查清單</div>
+        </div>
+        <div class="emp">
+          <div class="nm"><b>短視頻</b><span>長片揀精彩位、切 9:16、加字幕、出 Shorts、排程</span></div>
+          <div class="q">「將呢條長片剪 3–8 條 Shorts」</div>
+          <div class="d"><b>交出：</b>Shorts mp4（9:16＋粵語繁中字幕）、每條時間碼／標題 draft 清單、上載連結（unlisted，批後 public）</div>
+        </div>
+        <div class="emp">
+          <div class="nm"><b>普通話版</b><span>粵語片逐句轉普通話：換聲＋字幕</span></div>
+          <div class="q">「將呢條粵語片出一個普通話版」</div>
+          <div class="d"><b>交出：</b>普通話版 mp4（簡體字幕）、60 秒逐句對照樣本</div>
+        </div>
+        <div class="emp">
+          <div class="nm"><b>PPT 簡報</b><span>網頁版 PPT、.pptx、圖表、講稿備註</span></div>
+          <div class="q">「將呢份資料做成 10 頁 PPT」</div>
+          <div class="d"><b>交出：</b>單檔 HTML PPT 或 .pptx、圖表、講稿備註（可選）</div>
+        </div>
+        <div class="emp">
+          <div class="nm"><b>做圖／海報</b><span>海報、keyvisual、封面；GoMan 活動頁設定</span></div>
+          <div class="q">「出一張 9:16＋1:1 活動海報，順便開埋 GoMan 活動頁」</div>
+          <div class="d"><b>交出：</b>9:16 及 1:1 圖檔、GoMan 活動頁（設定好）、活動 public_url</div>
+        </div>
+        <div class="emp">
+          <div class="nm"><b>Seminar 文案</b><span>活動全套文字：標題、社交、Email、WhatsApp、排期表</span></div>
+          <div class="q">「幫我寫呢場 seminar 嘅全套宣傳文案」</div>
+          <div class="d"><b>交出：</b>caption-social／linkedin／x、long-copy、email、whatsapp、manifest、checklist</div>
+        </div>
+        <div class="emp">
+          <div class="nm"><b>頻道影片</b><span>AI Shark 講故事頻道：分鏡、2D 動畫、白板動畫、上片</span></div>
+          <div class="q">「將呢個故事做成 AI Shark 片」</div>
+          <div class="d"><b>交出：</b>分鏡腳本、成片 mp4、封面、YouTube 上載（draft／排期）</div>
+        </div>
+        <div class="emp">
+          <div class="nm"><b>節慶影片</b><span>農曆新年 FB 影片一條龍：腳本、出片、封面、文案</span></div>
+          <div class="q">「幫我出今年 CNY 嘅 FB 片」</div>
+          <div class="d"><b>交出：</b>腳本分鏡表、成片 mp4、封面圖、FB 文案（draft）</div>
+        </div>
+        </div>
+      </div>
+      <div class="empdept">
+        <h3>客戶與發佈<small>SALES · 3 個</small></h3>
+        <div class="emplist">
+        <div class="emp">
+          <div class="nm"><b>搵客 Email</b><span>名單、睇網站、開發信、跟進；讀 Zo 每日 pipeline 結果</span></div>
+          <div class="q">「幫我睇今個星期搵客 pipeline 跑到邊、邊個卡住」</div>
+          <div class="d"><b>交出：</b>進度報告（batch／名單數／demo／寄出／回覆／樽頸）、卡點建議</div>
+        </div>
+        <div class="emp">
+          <div class="nm"><b>多渠道發佈</b><span>一條片走完：GoMan 專欄、FB／IG／Threads／LinkedIn、WhatsApp 群發</span></div>
+          <div class="q">「將呢條 YouTube 片發去全部渠道」</div>
+          <div class="d"><b>交出：</b>GoMan 專欄文章（public_url）、各平台貼文 URL、WhatsApp 群發成功／失敗群數＋覆蓋人數、發佈報告</div>
+        </div>
+        <div class="emp">
+          <div class="nm"><b>圖文發佈</b><span>YouTube 上載、1:1 圖文帖、跨平台發佈、置頂留言稿</span></div>
+          <div class="q">「幫我上載呢條片去 YouTube，再出圖文帖」</div>
+          <div class="d"><b>交出：</b>YouTube videoId／連結／privacyStatus、1:1 圖、三平台文案、各平台 URL、置頂留言稿</div>
+        </div>
+        </div>
+      </div>
+      <div class="empdept">
+        <h3>技術<small>IT · 3 個</small></h3>
+        <div class="emplist">
+        <div class="emp">
+          <div class="nm"><b>技術支援</b><span>系統、工具、權限、出錯排查</span></div>
+          <div class="q">「我個工具用唔到，幫我查」</div>
+          <div class="d"><b>交出：</b>問題原因、修復結果／workaround、下一步建議</div>
+        </div>
+        <div class="emp">
+          <div class="nm"><b>介面調整</b><span>DSH 介面：加頁面、分頁、按鈕、整理 UI</span></div>
+          <div class="q">「喺 DSH 加一個睇數分頁／搬個按鈕」</div>
+          <div class="d"><b>交出：</b>改動檔案清單（全路徑）、實測結果、你需要做嘅一步（例如重啟 DSH）</div>
+        </div>
+        <div class="emp">
+          <div class="nm"><b>雲端管理</b><span>Zo Computer：檔案、服務、網站、排程、已接駁 app</span></div>
+          <div class="q">「幫我喺 Zo 開個網頁／查 server 狀態／改排程」</div>
+          <div class="d"><b>交出：</b>改動結果、檔案路徑／服務狀態、網站 public_url</div>
+        </div>
+        </div>
+      </div>
+      <div class="empdept">
+        <h3>財務<small>FINANCE · 3 個</small></h3>
+        <div class="emplist">
+        <div class="emp">
+          <div class="nm"><b>會計記帳</b><span>讀 WhatsApp 單據／訊息、開發票、對帳、月結、異常預警</span></div>
+          <div class="q">「幫我睇 WhatsApp 有咩單、開返張發票」</div>
+          <div class="d"><b>交出：</b>發票（Lemon Invoice）、帳目快照（總單數／未收總額／逾期清單）、月結表、異常清單</div>
+        </div>
+        <div class="emp">
+          <div class="nm"><b>定價</b><span>Package 分層、價位建議、改價 diff</span></div>
+          <div class="q">「幫我重新設計 OPC DFY package 分層」</div>
+          <div class="d"><b>交出：</b>package 表、價位建議＋理據、改動 diff、更新清單</div>
+        </div>
+        <div class="emp">
+          <div class="nm"><b>報價</b><span>報價書草案：Scope、逐項報價、工期、客戶確認稿</span></div>
+          <div class="q">「幫我出一份學校網站報價書」</div>
+          <div class="d"><b>交出：</b>報價書（客戶版／內部版）、Scope 逐項確認表、工期與付款條款、三方比較（如需要）</div>
+        </div>
+        </div>
+      </div>
+      <div class="empdept">
+        <h3>總部<small>HQ · 3 個</small></h3>
+        <div class="emplist">
+        <div class="emp">
+          <div class="nm"><b>統籌派工</b><span>拆工、派工、驗收、對外決定</span></div>
+          <div class="q">「幫我將呢個 project 拆開分畀各部門、跟到出街」</div>
+          <div class="d"><b>交出：</b>分派清單、進度／驗收報告、最終成果連結／檔案</div>
+        </div>
+        <div class="emp">
+          <div class="nm"><b>秘書／HR</b><span>提醒、匯報、查崗、催辦升級</span></div>
+          <div class="q">「我而家邊個員工等緊我批／邊個卡住？」</div>
+          <div class="d"><b>交出：</b>待辦／卡點／等批清單、查崗報告、升級建議</div>
+        </div>
+        <div class="emp">
+          <div class="nm"><b>需求逼問</b><span>開工前問清範圍、完成定義、驗收方法、寫規格</span></div>
+          <div class="q">「幫我開工前問清呢件事要點做」</div>
+          <div class="d"><b>交出：</b>一頁規格（做乜／唔做乜／完成定義／驗收方法／限制／負責人）、已拍板決定清單</div>
+        </div>
+        </div>
+      </div>
       <p class="lead" style="margin:20px 0 0">10+ 條流水線：影片、Shorts、普通話版、口播、海報、PPT、多渠道發佈、搵客 Email、報價、會計、Seminar 文案——全部都喺同一個介面，叫一聲就開工。</p>
     </div>
   </div>
+
   <div class="wrap sheetwrap deckled">
     <div class="sheet">
       <div class="k">Two Ways To Start</div>
@@ -254,6 +403,7 @@
       </div>
     </div>
   </div>
+
   <div class="wrap sheetwrap deckled">
     <div class="sheet" id="funnel">
       <div class="psheet-k">The Funnel · 由呢度開始</div>
@@ -287,6 +437,7 @@
       </div>
     </div>
   </div>
+
   <div class="wrap sheetwrap deckled">
     <div class="sheet" id="story">
       <div class="k">User Story</div>
@@ -299,6 +450,7 @@
       </div>
     </div>
   </div>
+
   <div class="wrap sheetwrap deckled">
     <div class="sheet" id="signup">
       <div class="form-box">
@@ -314,6 +466,7 @@
       </div>
     </div>
   </div>
+
   <div class="wrap sheetwrap deckled">
     <div class="sheet">
       <div class="k">FAQ</div>
@@ -327,12 +480,14 @@
     </div>
   </div>
 </main>
+
 <footer>
   <div class="wrap">
     <p>LION AI LIMITED　獅子智能有限公司</p>
     <p style="margin-top:6px"><a href="https://lion88.ai">lion88.ai</a>　｜　<a href="mailto:bruce@lion88.ai">bruce@lion88.ai</a></p>
   </div>
 </footer>
+
 <script>
 var WHATSAPP = "85253658811";
 function go(kind){
