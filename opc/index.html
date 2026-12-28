@@ -28,7 +28,6 @@
     -webkit-font-smoothing:antialiased;
   }
   .wrap{max-width:1040px;margin:0 auto;padding:0 22px;}
-
   .sheetwrap{padding:22px 0;}
   .sheet{
     position:relative;
@@ -44,7 +43,6 @@
   h2{font-size:clamp(23px,3.4vw,33px);font-weight:700;line-height:1.2;margin:8px 0 6px;color:var(--ink);}
   h2 em,h1 em{font-style:italic;color:var(--accent);}
   .lead{color:var(--ink2);font-size:15.5px;max-width:760px;margin-bottom:20px;}
-
   nav{position:sticky;top:0;z-index:60;background:var(--paper),var(--page);
       box-shadow:0 1px 0 rgb(74 44 34 / .5),0 10px 16px rgb(20 12 7 / .45);}
   nav .wrap{display:flex;align-items:center;justify-content:space-between;height:56px;}
@@ -55,7 +53,6 @@
           transition:transform .08s,box-shadow .08s;}
   .navbtn:hover{transform:translateY(-1px);}
   .navbtn:active{transform:translate(1px,2px);box-shadow:var(--cut),1px 1px 1px rgb(74 44 34 / .45);}
-
   .pbtn{display:inline-block;font:600 15px Georgia,'Noto Serif TC',serif;letter-spacing:.06em;color:var(--ink);
         background:var(--paper),var(--page2);padding:13px 24px;border-radius:3px 4px 3px 5px;
         text-decoration:none;box-shadow:var(--cut),1px 2px 0 var(--edge),var(--contact),var(--cast);
@@ -64,7 +61,6 @@
   .pbtn:active{transform:translate(1px,2px);box-shadow:var(--cut),1px 1px 1px rgb(74 44 34 / .45);}
   .pbtn.primary{background:var(--paper),var(--accent);color:var(--core);}
   .pbtn:focus-visible{outline:2px dashed var(--ink);outline-offset:3px;}
-
   .hero-sheet{padding:48px 44px 40px;}
   .hero-sheet h1{font-size:clamp(36px,6.4vw,64px);line-height:1.08;font-weight:700;letter-spacing:-.01em;margin:14px 0 16px;}
   .hero-sheet .sub{font-size:clamp(15.5px,2.1vw,19px);color:var(--ink2);max-width:760px;}
@@ -76,12 +72,15 @@
   .tape{display:inline-block;background:rgba(217,164,65,.55);color:#4a2f1c;font-size:11px;font-weight:700;
         letter-spacing:.12em;text-transform:uppercase;padding:3px 12px;transform:rotate(-1.2deg);
         box-shadow:0 1px 2px rgb(74 44 34 / .25);}
-
-  .vidmat{background:#2a1a12;padding:12px;border-radius:3px 5px 4px 6px;
-          box-shadow:var(--cut),1px 2px 0 #1a0f09,var(--contact),var(--cast);}
-  .vid{position:relative;padding-bottom:56.25%;height:0;overflow:hidden;border-radius:2px;background:#000;}
-  .vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0;}
-
+  .ytcard{position:relative;display:block;border-radius:3px;overflow:hidden;background:#1a0f09;
+          box-shadow:var(--cut),1px 2px 0 var(--edge),var(--contact),var(--cast);}
+  .ytcard img{display:block;width:100%;height:auto;}
+  .ytcard .ytplay{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:76px;height:56px;
+        border-radius:8px;background:rgba(164,81,47,.94);color:var(--core);display:flex;align-items:center;
+        justify-content:center;font-size:26px;box-shadow:0 3px 10px rgba(0,0,0,.45);}
+  .ytcard .ytgo{position:absolute;left:14px;bottom:14px;background:rgba(42,26,18,.85);color:var(--core);
+        font-size:13px;padding:6px 12px;border-radius:2px;letter-spacing:.04em;}
+  .ytcard:hover .ytplay{background:var(--accent2);}
   .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:18px 0 22px;}
   .stat{background:var(--paper),var(--page2);border-radius:3px 5px 3px 5px;padding:20px 16px;text-align:center;
         box-shadow:var(--cut),1px 2px 0 var(--edge),var(--contact),6px 8px 12px rgb(74 44 34 / .18);}
@@ -94,7 +93,6 @@
   .roles{display:flex;flex-wrap:wrap;gap:7px;}
   .role{font-size:12.5px;padding:4px 10px;border-radius:2px;background:rgba(90,58,40,.07);
         box-shadow:inset 0 0 0 1px rgb(90 58 40 / .28);color:var(--ink2);}
-
   .plans{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px;}
   .plan{position:relative;background:var(--paper),var(--page2);border-radius:4px 6px 5px 7px;padding:28px 24px;
         box-shadow:var(--cut),1px 2px 0 var(--edge),var(--contact),var(--cast);}
@@ -104,14 +102,10 @@
              box-shadow:1px 2px 0 var(--accent2),0 2px 4px rgb(74 44 34 / .3);}
   .plan .tag.alt{background:var(--ochre);color:#3d2a12;box-shadow:1px 2px 0 #9b7426,0 2px 4px rgb(74 44 34 / .3);}
   .plan h3{font-size:17px;font-weight:700;margin-bottom:4px;}
-  .plan .price{font-size:36px;font-style:italic;font-weight:700;color:var(--accent);line-height:1.1;margin:8px 0 2px;}
-  .plan .price small{font-size:13px;font-style:normal;color:var(--ink3);font-weight:400;}
   .plan p.d{font-size:13.5px;color:var(--ink2);}
   .plan ul{list-style:none;margin-top:12px;}
   .plan li{font-size:13.5px;color:var(--ink2);padding:4px 0 4px 18px;position:relative;}
   .plan li:before{content:"";position:absolute;left:0;top:11px;width:6px;height:6px;border-radius:50%;background:var(--accent);}
-
-  .paperband{padding:14px 0;}
   .psheet-k{font-size:11px;letter-spacing:.18em;text-transform:uppercase;font-weight:600;color:var(--ink3);}
   .pfunnel{display:flex;flex-direction:column;align-items:center;gap:12px;margin-top:18px;}
   .ptier{position:relative;display:flex;align-items:center;gap:14px;background:var(--paper),var(--page2);
@@ -129,7 +123,6 @@
   .ptag{font-size:11px;font-weight:700;letter-spacing:.08em;color:var(--accent);
         background:rgba(164,81,47,.12);border:1px solid rgba(164,81,47,.3);border-radius:2px;padding:2px 9px;white-space:nowrap;}
   .pfoot{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;margin-top:24px;}
-
   .stories{display:grid;grid-template-columns:repeat(2,1fr);gap:26px;margin-top:18px;align-items:start;}
   .shot{position:relative;margin:0;background:var(--page2);padding:10px 10px 12px;border-radius:2px;
         box-shadow:var(--cut),1px 2px 0 var(--edge),var(--contact),8px 10px 16px rgb(74 44 34 / .25);
@@ -139,7 +132,6 @@
   .shot:before{content:"";position:absolute;top:-9px;left:50%;width:72px;height:20px;
                transform:translateX(-50%) rotate(-2deg);background:rgba(217,164,65,.55);
                box-shadow:0 1px 2px rgb(74 44 34 / .25);}
-
   .form-box{max-width:620px;}
   .form-box h3{font-size:24px;font-weight:700;margin-bottom:4px;}
   .form-box p.fs{font-size:14px;color:var(--ink2);margin-bottom:18px;}
@@ -151,7 +143,6 @@
   .field input:focus{box-shadow:inset 0 1px 3px rgb(74 44 34 / .3),0 0 0 2px var(--accent);}
   .form-box button{width:100%;margin-top:6px;font-size:16px;padding:15px;}
   .form-note{font-size:12px;color:var(--ink3);margin-top:10px;}
-
   details{background:var(--paper),var(--page2);border-radius:3px 5px 4px 6px;margin-bottom:10px;
           box-shadow:var(--cut),1px 2px 0 var(--edge),var(--contact),4px 6px 10px rgb(74 44 34 / .16);}
   summary{cursor:pointer;list-style:none;padding:14px 18px;font-weight:700;font-size:15.5px;color:var(--ink);}
@@ -159,10 +150,8 @@
   summary:before{content:"＋ ";color:var(--accent);font-weight:700;}
   details[open] summary:before{content:"－ ";}
   details p{padding:0 18px 15px;font-size:14px;color:var(--ink2);}
-
   footer{padding:44px 0 56px;text-align:center;color:rgba(239,224,194,.72);font-size:12.5px;}
   footer a{color:rgba(255,202,120,.9);}
-
   @media(max-width:720px){
     .sheet{padding:28px 20px 24px;}
     .hero-sheet{padding:32px 22px 28px;}
@@ -178,14 +167,12 @@
 </style>
 </head>
 <body>
-
 <nav>
   <div class="wrap">
     <div class="brand">AI Lion · OPC</div>
     <a class="navbtn" href="#signup">報名免費講座</a>
   </div>
 </nav>
-
 <main>
   <div class="wrap sheetwrap deckled">
     <div class="sheet hero-sheet">
@@ -203,20 +190,19 @@
       <p class="note" style="margin-top:14px">線上 Zoom · 每週三晚 8:00 ／ 線下限額場 · 名額有限</p>
     </div>
   </div>
-
   <div class="wrap sheetwrap deckled">
     <div class="sheet" id="video">
       <div class="k">System Demo</div>
       <h2>睇一次真實操作</h2>
       <p class="lead">4 分 51 秒，睇清楚一個系統點樣做完成間公司：有咩部門、有邊 22 個員工、點樣分工。</p>
-      <div class="vidmat">
-        <div class="vid">
-          <iframe src="https://www.youtube.com/embed/T8NwaAZzMiM" title="OPC 一人公司 DFY 系統介紹" allowfullscreen loading="lazy"></iframe>
-        </div>
-      </div>
+      <a class="ytcard" href="https://youtu.be/T8NwaAZzMiM" target="_blank" rel="noopener">
+        <img src="https://i.ytimg.com/vi/T8NwaAZzMiM/maxresdefault.jpg" alt="OPC 一人公司 DFY 系統介紹（YouTube 影片）" loading="lazy">
+        <span class="ytplay">▶</span>
+        <span class="ytgo">在 YouTube 觀看 ↗</span>
+      </a>
+      <p class="note" style="margin-top:10px">影片連結：<a href="https://youtu.be/T8NwaAZzMiM" target="_blank" rel="noopener">https://youtu.be/T8NwaAZzMiM</a></p>
     </div>
   </div>
-
   <div class="wrap sheetwrap deckled">
     <div class="sheet">
       <div class="k">The System</div>
@@ -239,7 +225,6 @@
       <p class="lead" style="margin:20px 0 0">10+ 條流水線：影片、Shorts、普通話版、口播、海報、PPT、多渠道發佈、搵客 Email、報價、會計、Seminar 文案——全部都喺同一個介面，叫一聲就開工。</p>
     </div>
   </div>
-
   <div class="wrap sheetwrap deckled">
     <div class="sheet">
       <div class="k">Two Ways To Start</div>
@@ -248,7 +233,6 @@
         <div class="plan hot">
           <span class="tag">限 10 個 · 我幫你裝</span>
           <h3>代設（Done For You）</h3>
-          <div class="price">HK$9,800<small> 一次性</small></div>
           <p class="d">我幫你安裝、設定、用你素材跑通一次。</p>
           <ul>
             <li>系統安裝及設定</li>
@@ -260,7 +244,6 @@
         <div class="plan">
           <span class="tag alt">自己裝</span>
           <h3>自學／自裝課程</h3>
-          <div class="price">HK$6,000<small> 一年</small></div>
           <p class="d">跟 14 步安裝包，一步一步自己裝。</p>
           <ul>
             <li>14 步安裝包</li>
@@ -269,10 +252,8 @@
           </ul>
         </div>
       </div>
-      <p class="note" style="margin-top:14px">過年後會調整價目，現價只到農曆年前。</p>
     </div>
   </div>
-
   <div class="wrap sheetwrap deckled">
     <div class="sheet" id="funnel">
       <div class="psheet-k">The Funnel · 由呢度開始</div>
@@ -291,7 +272,7 @@
         </div>
         <div class="ptier pt3">
           <span class="pnum">03</span>
-          <div class="ptxt"><b>二選一</b><span>自學 HK$6,000 ／ 代設 HK$9,800（限 10 個）</span></div>
+          <div class="ptxt"><b>二選一</b><span>自學／我幫你裝（代設，限 10 個）</span></div>
           <span class="ptag">你決定</span>
         </div>
         <div class="ptier pt4">
@@ -302,11 +283,10 @@
       </div>
       <div class="pfoot">
         <a class="pbtn primary" href="#signup">報名免費線上講座</a>
-        <span class="note">第 1 步免費 · 限 10 個代設名額 · 過年後調整價目</span>
+        <span class="note">第 1 步免費 · 限 10 個代設名額</span>
       </div>
     </div>
   </div>
-
   <div class="wrap sheetwrap deckled">
     <div class="sheet" id="story">
       <div class="k">User Story</div>
@@ -319,7 +299,6 @@
       </div>
     </div>
   </div>
-
   <div class="wrap sheetwrap deckled">
     <div class="sheet" id="signup">
       <div class="form-box">
@@ -335,7 +314,6 @@
       </div>
     </div>
   </div>
-
   <div class="wrap sheetwrap deckled">
     <div class="sheet">
       <div class="k">FAQ</div>
@@ -344,19 +322,17 @@
         <details><summary>我唔識技術，裝得到嗎？</summary><p>得。代設方案係我親手幫你裝好；自學課程有 14 步安裝包，逐步跟住做。</p></details>
         <details><summary>同 ChatGPT 有咩分別？</summary><p>ChatGPT 係一個對話框，你要自己記住每一步。呢度係一隊 22 個有崗位、有分工嘅 AI 員工，同一個介面。</p></details>
         <details><summary>22 個 AI 員工係咩？</summary><p>四個部門＋一個總部：內容生產 10、客戶與發佈 3、技術 3、財務 3、總部 3。</p></details>
-        <details><summary>要幾多錢？</summary><p>代設 HK$9,800（限 10 個）；自學課程 HK$6,000。</p></details>
+        <details><summary>開始有邊兩個方法？</summary><p>兩個方法：你自己跟 14 步安裝包裝（自學），或者我幫你安裝、設定、用你素材跑通一次（代設，限 10 個）。</p></details>
       </div>
     </div>
   </div>
 </main>
-
 <footer>
   <div class="wrap">
     <p>LION AI LIMITED　獅子智能有限公司</p>
     <p style="margin-top:6px"><a href="https://lion88.ai">lion88.ai</a>　｜　<a href="mailto:bruce@lion88.ai">bruce@lion88.ai</a></p>
   </div>
 </footer>
-
 <script>
 var WHATSAPP = "85253658811";
 function go(kind){
@@ -370,7 +346,6 @@ function go(kind){
 document.getElementById('f').addEventListener('submit', function(){
   if (window.fbq) { fbq('track','Lead'); }
 }, true);
-
 (function(){
   function rng(seed){
     return function(){
@@ -403,7 +378,6 @@ document.getElementById('f').addEventListener('submit', function(){
     sheets.forEach(function(el){ ro.observe(el); });
   }
 })();
-
 (function(){
   var tiers = document.querySelectorAll('#funnel .ptier');
   if (!tiers.length) return;
