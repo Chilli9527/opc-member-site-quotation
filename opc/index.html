@@ -6,515 +6,217 @@
 <title>一個人，請咗 22 個 AI 員工｜OPC 免費線上講座</title>
 <meta property="og:image" content="https://opc-landing-assets.vercel.app/og.png">
 <meta name="description" content="OPC（One Person Company）AI 員工系統：22 個 AI 員工、10+ 條流水線。免費線上講座，睇一次真實操作：出片、出圖、出報價。">
-<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;600;700&display=swap" rel="stylesheet">
-<style>
-  :root{
-    --ink:#5a3a28; --ink2:rgba(90,58,40,.84); --ink3:rgba(90,58,40,.62);
-    --page:#efe0c2; --page2:#f4ead6; --core:#fbf6ea; --accent:#a4512f; --accent2:#7d3a22;
-    --edge:#d9c49c; --surround:#2a1a12;
-    --light:#ffc45a; --ochre:#d9a441; --sage:#8e9a5b; --teal:#5e9c9a; --rose:#c98374;
-    --cut: inset 1px 1px 0 rgb(251 246 234 / .78), 0 0 0 1px rgb(74 44 34 / .8), 1px 1px 0 1px rgb(74 44 34 / .8);
-    --contact: 2px 3px 2px rgb(74 44 34 / .45);
-    --cast: 10px 14px 22px rgb(74 44 34 / .24);
-    --paper: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='256' height='256'%3E%3Cfilter id='f'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9 .6' numOctaves='2' seed='7' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .35 0 0 0 0 .24 0 0 0 0 .15 .4 0 0 0 -.16'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23f)'/%3E%3C/svg%3E");
-    --paper-up: linear(0,.024,.087,.18,.297,.431,.574,.72,.861,.993,1.091,1.124,1.095,1.032,.971,.936,.936,.964,1.003,1.033,1.043,1.032,1.009,.986,.974,.975,.987,1.002,1.013,1.016,1.011,1.003,.995,.992,.993,.996,1,1.002,1.003,1.002,1);
-  }
-  *{box-sizing:border-box;margin:0;padding:0;}
-  html{scroll-behavior:smooth;}
-  body{
-    background:radial-gradient(1200px 700px at 50% -10%, #3a2418, var(--surround) 70%) fixed, var(--surround);
-    color:var(--ink);
-    font:17px/1.6 Georgia,'Times New Roman','Noto Serif TC','Songti TC','PingFang TC',serif;
-    -webkit-font-smoothing:antialiased;
-  }
-  .wrap{max-width:1040px;margin:0 auto;padding:0 22px;}
-
-  /* ---------- PAPER SHEET ---------- */
-  .sheetwrap{padding:22px 0;}
-  .sheet{
-    position:relative;
-    background:var(--paper),var(--page);
-    border-radius:4px 6px 5px 7px;
-    box-shadow:var(--cut),1px 2px 0 var(--edge),var(--contact),var(--cast);
-    padding:40px 38px 34px;
-  }
-  .deckled .sheet{clip-path:polygon(0 0,100% 0,100% 100%,0 100%);}
-  .deckled .sheetwrap{filter:drop-shadow(1px 1px 0 rgba(74,44,34,.85)) drop-shadow(10px 14px 14px rgba(74,44,34,.30));}
-  .deckled .sheet{box-shadow:none;}
-  .k{font-size:11px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--ink3);}
-  h2{font-size:clamp(23px,3.4vw,33px);font-weight:700;line-height:1.2;margin:8px 0 6px;color:var(--ink);}
-  h2 em,h1 em{font-style:italic;color:var(--accent);}
-  .lead{color:var(--ink2);font-size:15.5px;max-width:760px;margin-bottom:20px;}
-
-  /* ---------- NAV ---------- */
-  nav{position:sticky;top:0;z-index:60;background:var(--paper),var(--page);
-      box-shadow:0 1px 0 rgb(74 44 34 / .5),0 10px 16px rgb(20 12 7 / .45);}
-  nav .wrap{display:flex;align-items:center;justify-content:space-between;height:56px;}
-  .brand{font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--ink);}
-  .navbtn{font:600 12.5px Georgia,'Noto Serif TC',serif;letter-spacing:.08em;color:var(--core);
-          background:var(--paper),var(--accent);padding:9px 16px;border-radius:3px 4px 3px 5px;
-          text-decoration:none;box-shadow:var(--cut),1px 2px 0 var(--accent2),var(--contact);
-          transition:transform .08s,box-shadow .08s;}
-  .navbtn:hover{transform:translateY(-1px);}
-  .navbtn:active{transform:translate(1px,2px);box-shadow:var(--cut),1px 1px 1px rgb(74 44 34 / .45);}
-
-  /* ---------- BUTTONS ---------- */
-  .pbtn{display:inline-block;font:600 15px Georgia,'Noto Serif TC',serif;letter-spacing:.06em;color:var(--ink);
-        background:var(--paper),var(--page2);padding:13px 24px;border-radius:3px 4px 3px 5px;
-        text-decoration:none;box-shadow:var(--cut),1px 2px 0 var(--edge),var(--contact),var(--cast);
-        transition:transform .08s,box-shadow .08s;cursor:pointer;border:0;}
-  .pbtn:hover{transform:translateY(-1px);}
-  .pbtn:active{transform:translate(1px,2px);box-shadow:var(--cut),1px 1px 1px rgb(74 44 34 / .45);}
-  .pbtn.primary{background:var(--paper),var(--accent);color:var(--core);}
-  .pbtn:focus-visible{outline:2px dashed var(--ink);outline-offset:3px;}
-
-  /* ---------- HERO ---------- */
-  .hero-sheet{padding:48px 44px 40px;}
-  .hero-sheet h1{font-size:clamp(36px,6.4vw,64px);line-height:1.08;font-weight:700;letter-spacing:-.01em;margin:14px 0 16px;}
-  .hero-sheet .sub{font-size:clamp(15.5px,2.1vw,19px);color:var(--ink2);max-width:760px;}
-  .chips{display:flex;flex-wrap:wrap;gap:9px;margin-top:22px;}
-  .chip{background:var(--paper),var(--page2);border-radius:2px 3px 2px 4px;padding:5px 12px;font-size:12.5px;font-weight:600;
-        color:var(--ink2);box-shadow:inset 1px 1px 0 rgb(251 246 234 / .8),0 0 0 1px rgb(74 44 34 / .55),1px 2px 0 var(--edge),1px 2px 2px rgb(74 44 34 / .3);}
-  .hero-cta{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:28px;}
-  .note{font-size:12.5px;color:var(--ink3);}
-  .tape{display:inline-block;background:rgba(217,164,65,.55);color:#4a2f1c;font-size:11px;font-weight:700;
-        letter-spacing:.12em;text-transform:uppercase;padding:3px 12px;transform:rotate(-1.2deg);
-        box-shadow:0 1px 2px rgb(74 44 34 / .25);}
-
-  /* ---------- VIDEO ---------- */
-  .vidmat{background:#2a1a12;padding:12px;border-radius:3px 5px 4px 6px;
-          box-shadow:var(--cut),1px 2px 0 #1a0f09,var(--contact),var(--cast);}
-  .vid{position:relative;padding-bottom:56.25%;height:0;overflow:hidden;border-radius:2px;background:#000;}
-  .vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0;}
-  .ytcard{position:relative;display:block;border-radius:3px;overflow:hidden;background:#1a0f09;
-          box-shadow:var(--cut),1px 2px 0 var(--edge),var(--contact),var(--cast);}
-  .ytcard img{display:block;width:100%;height:auto;}
-  .ytcard .ytplay{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:76px;height:56px;
-        border-radius:8px;background:rgba(164,81,47,.94);color:var(--core);display:flex;align-items:center;
-        justify-content:center;font-size:26px;box-shadow:0 3px 10px rgba(0,0,0,.45);}
-  .ytcard .ytgo{position:absolute;left:14px;bottom:14px;background:rgba(42,26,18,.85);color:var(--core);
-        font-size:13px;padding:6px 12px;border-radius:2px;letter-spacing:.04em;}
-  .ytcard:hover .ytplay{background:var(--accent2);}
-
-  /* ---------- STATS / DEPTS ---------- */
-  .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:18px 0 22px;}
-  .stat{background:var(--paper),var(--page2);border-radius:3px 5px 3px 5px;padding:20px 16px;text-align:center;
-        box-shadow:var(--cut),1px 2px 0 var(--edge),var(--contact),6px 8px 12px rgb(74 44 34 / .18);}
-  .stat b{display:block;font-size:clamp(30px,5vw,44px);font-style:italic;font-weight:700;color:var(--accent);line-height:1;}
-  .stat span{font-size:13px;color:var(--ink2);}
-  .dept{display:grid;grid-template-columns:190px 1fr;gap:16px;padding:14px 0;border-top:1px dashed rgb(90 58 40 / .35);}
-  .dept:first-child{border-top:0;}
-  .dept h3{font-size:15px;font-weight:700;color:var(--ink);}
-  .dept h3 small{display:block;font-size:11px;letter-spacing:.1em;color:var(--ink3);font-weight:600;margin-top:2px;}
-  .roles{display:flex;flex-wrap:wrap;gap:7px;}
-  .role{font-size:12.5px;padding:4px 10px;border-radius:2px;background:rgba(90,58,40,.07);
-        box-shadow:inset 0 0 0 1px rgb(90 58 40 / .28);color:var(--ink2);}
-
-
-  .empdept{margin-top:22px;}
-  .empdept h3{font-size:16px;font-weight:700;color:var(--ink);padding-bottom:6px;border-bottom:1px dashed rgb(90 58 40 / .4);}
-  .empdept h3 small{font-size:11px;letter-spacing:.12em;color:var(--ink3);font-weight:600;margin-left:8px;text-transform:uppercase;}
-  .emplist{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px;}
-  .emp{background:var(--paper),var(--page2);border-radius:3px 5px 3px 5px;padding:12px 14px;min-width:0;
-       box-shadow:var(--cut),1px 2px 0 var(--edge),2px 3px 4px rgb(74 44 34 / .2);}
-  .emp .nm{display:block;margin-bottom:4px;}
-  .emp .nm b{font-size:15px;font-weight:700;color:#3f2716;}
-  .emp .nm span{display:block;font-size:11.5px;color:var(--ink3);line-height:1.45;margin-top:1px;}
-  .emp .q{font-size:13px;color:var(--ink2);font-style:italic;margin:4px 0;line-height:1.5;}
-  .emp .d{font-size:12px;color:var(--ink3);line-height:1.5;}
-  .emp .d b{color:var(--ink2);font-weight:600;}
-  @media(max-width:720px){.emplist{grid-template-columns:1fr;}}
-
-  /* ---------- PRICING ---------- */
-  .plans{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px;}
-  .plan{position:relative;background:var(--paper),var(--page2);border-radius:4px 6px 5px 7px;padding:28px 24px;
-        box-shadow:var(--cut),1px 2px 0 var(--edge),var(--contact),var(--cast);}
-  .plan.hot{box-shadow:var(--cut),1px 2px 0 var(--edge),var(--contact),var(--cast),0 0 0 2px var(--accent);}
-  .plan .tag{position:absolute;top:-12px;left:20px;background:var(--accent);color:var(--core);font-size:11px;
-             font-weight:700;letter-spacing:.1em;padding:4px 11px;border-radius:2px;
-             box-shadow:1px 2px 0 var(--accent2),0 2px 4px rgb(74 44 34 / .3);}
-  .plan .tag.alt{background:var(--ochre);color:#3d2a12;box-shadow:1px 2px 0 #9b7426,0 2px 4px rgb(74 44 34 / .3);}
-  .plan h3{font-size:17px;font-weight:700;margin-bottom:4px;}
-  .plan .price{font-size:36px;font-style:italic;font-weight:700;color:var(--accent);line-height:1.1;margin:8px 0 2px;}
-  .plan .price small{font-size:13px;font-style:normal;color:var(--ink3);font-weight:400;}
-  .plan p.d{font-size:13.5px;color:var(--ink2);}
-  .plan ul{list-style:none;margin-top:12px;}
-  .plan li{font-size:13.5px;color:var(--ink2);padding:4px 0 4px 18px;position:relative;}
-  .plan li:before{content:"";position:absolute;left:0;top:11px;width:6px;height:6px;border-radius:50%;background:var(--accent);}
-
-  /* ---------- TESTIMONIALS ---------- */
-  .stories{display:grid;grid-template-columns:repeat(2,1fr);gap:26px;margin-top:18px;align-items:start;}
-  .shot{position:relative;margin:0;background:var(--page2);padding:10px 10px 12px;border-radius:2px;
-        box-shadow:var(--cut),1px 2px 0 var(--edge),var(--contact),8px 10px 16px rgb(74 44 34 / .25);
-        transform:rotate(-1deg);}
-  .stories .shot:nth-child(2n){transform:rotate(1deg);}
-  .shot img{display:block;width:100%;height:auto;border-radius:1px;}
-  .shot:before{content:"";position:absolute;top:-9px;left:50%;width:72px;height:20px;
-               transform:translateX(-50%) rotate(-2deg);background:rgba(217,164,65,.55);
-               box-shadow:0 1px 2px rgb(74 44 34 / .25);}
-
-  /* ---------- SIGNUP FORM ---------- */
-  .form-box{max-width:620px;}
-  .form-box h3{font-size:24px;font-weight:700;margin-bottom:4px;}
-  .form-box p.fs{font-size:14px;color:var(--ink2);margin-bottom:18px;}
-  .field{margin-bottom:14px;}
-  .field label{display:block;font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--ink3);margin-bottom:5px;}
-  .field input{width:100%;background:var(--core);border:0;border-radius:2px 3px 2px 4px;padding:12px 13px;
-               font:16px Georgia,'Noto Serif TC',serif;color:var(--ink);outline:none;
-               box-shadow:inset 0 1px 3px rgb(74 44 34 / .35),0 0 0 1px rgb(74 44 34 / .5);}
-  .field input:focus{box-shadow:inset 0 1px 3px rgb(74 44 34 / .3),0 0 0 2px var(--accent);}
-  .form-box button{width:100%;margin-top:6px;font-size:16px;padding:15px;}
-  .form-note{font-size:12px;color:var(--ink3);margin-top:10px;}
-
-  /* ---------- FAQ ---------- */
-  details{background:var(--paper),var(--page2);border-radius:3px 5px 4px 6px;margin-bottom:10px;
-          box-shadow:var(--cut),1px 2px 0 var(--edge),var(--contact),4px 6px 10px rgb(74 44 34 / .16);}
-  summary{cursor:pointer;list-style:none;padding:14px 18px;font-weight:700;font-size:15.5px;color:var(--ink);}
-  summary::-webkit-details-marker{display:none;}
-  summary:before{content:"＋ ";color:var(--accent);font-weight:700;}
-  details[open] summary:before{content:"－ ";}
-  details p{padding:0 18px 15px;font-size:14px;color:var(--ink2);}
-
-  /* ---------- FOOTER ---------- */
-  footer{padding:44px 0 56px;text-align:center;color:rgba(239,224,194,.72);font-size:12.5px;}
-  footer a{color:rgba(255,202,120,.9);}
-
-  @media(max-width:720px){
-    .sheet{padding:28px 20px 24px;}
-    .hero-sheet{padding:32px 22px 28px;}
-    .stats{grid-template-columns:1fr;}
-    .dept{grid-template-columns:1fr;gap:8px;}
-    .plans{grid-template-columns:1fr;}
-    .stories{grid-template-columns:1fr;}
-  }
-</style>
+<meta name="theme-color" content="#07090b">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="v2.css">
 </head>
 <body>
+<div class="progress" aria-hidden="true"></div>
 
-<nav>
-  <div class="wrap">
-    <div class="brand">AI Lion · OPC</div>
-    <a class="navbtn" href="#signup">報名免費講座</a>
+<nav class="nav" aria-label="主選單">
+  <div class="wrap nav-in">
+    <a class="brand" href="#top"><span class="brand-dot" aria-hidden="true"></span>AI Lion · OPC</a>
+    <a class="nav-cta" href="#signup">報名免費講座</a>
   </div>
 </nav>
 
-<main>
+<main id="main">
   <!-- HERO -->
-  <div class="wrap sheetwrap deckled">
-    <div class="sheet hero-sheet">
-      <span class="tape">OPC · ONE PERSON COMPANY</span>
-      <h1>一個人，<br>請咗 <em>22 個 AI 員工</em></h1>
-      <p class="sub">唔使請人、唔使學寫程式。一套 AI 員工系統，22 個崗位、10+ 條流水線——出片、出圖、文案、報價、PPT、發佈、搵客、會計，用日常講話叫佢做嘢。</p>
-      <div class="chips">
-        <span class="chip">內容生產 10</span><span class="chip">客戶與發佈 3</span><span class="chip">技術 3</span>
-        <span class="chip">財務 3</span><span class="chip">總部 3</span>
+  <header class="hero" id="top">
+    <svg class="orbits" viewBox="0 0 640 640" aria-hidden="true" focusable="false">
+      <defs>
+        <radialGradient id="coreGrad" cx="50%" cy="50%" r="50%">
+          <stop offset="0%" stop-color="#f7e7b4" stop-opacity=".95"/>
+          <stop offset="55%" stop-color="#e8c66a" stop-opacity=".28"/>
+          <stop offset="100%" stop-color="#e8c66a" stop-opacity="0"/>
+        </radialGradient>
+      </defs>
+      <circle cx="320" cy="320" r="92" fill="url(#coreGrad)" opacity=".6"/>
+      <circle cx="320" cy="320" r="120" fill="none" stroke="rgba(236,230,214,.10)" stroke-width="1" stroke-dasharray="1 9"/>
+<circle cx="320" cy="320" r="180" fill="none" stroke="rgba(236,230,214,.10)" stroke-width="1" stroke-dasharray="2 10"/>
+<circle cx="320" cy="320" r="240" fill="none" stroke="rgba(236,230,214,.10)" stroke-width="1" stroke-dasharray="1 12"/>
+<circle cx="320" cy="320" r="298" fill="none" stroke="rgba(236,230,214,.10)" stroke-width="1" stroke-dasharray="2 14"/>
+      <circle class="pulse" cx="320" cy="320" r="10" fill="none" stroke="#e8c66a" stroke-width="1.2" opacity=".5"/>
+      <circle cx="320" cy="320" r="5.5" fill="#f7e7b4"/>
+      <line x1="320" y1="320" x2="320.0" y2="202.0" stroke="rgba(236,230,214,.07)" stroke-width="1"/>
+<circle cx="320.0" cy="202.0" r="4.4" fill="#e8c66a" opacity="1"/>
+<line x1="320" y1="320" x2="436.9" y2="447.6" stroke="rgba(236,230,214,.07)" stroke-width="1"/>
+<circle cx="436.9" cy="447.6" r="3.2" fill="#e8c66a" opacity="0.92"/>
+<line x1="320" y1="320" x2="92.9" y2="300.1" stroke="rgba(236,230,214,.07)" stroke-width="1"/>
+<circle cx="92.9" cy="300.1" r="3.2" fill="#e8c66a" opacity="0.92"/>
+<line x1="320" y1="320" x2="544.6" y2="147.8" stroke="rgba(236,230,214,.07)" stroke-width="1"/>
+<circle cx="544.6" cy="147.8" r="4.4" fill="#e8c66a" opacity="1"/>
+<line x1="320" y1="320" x2="299.4" y2="436.2" stroke="rgba(236,230,214,.07)" stroke-width="1"/>
+<circle cx="299.4" cy="436.2" r="3.2" fill="#e8c66a" opacity="0.92"/>
+<line x1="320" y1="320" x2="227.1" y2="174.0" stroke="rgba(236,230,214,.07)" stroke-width="1"/>
+<circle cx="227.1" cy="174.0" r="3.2" fill="#e8c66a" opacity="0.92"/>
+<line x1="320" y1="320" x2="540.2" y2="379.2" stroke="rgba(236,230,214,.07)" stroke-width="1"/>
+<circle cx="540.2" cy="379.2" r="4.4" fill="#e8c66a" opacity="1"/>
+<line x1="320" y1="320" x2="68.8" y2="450.4" stroke="rgba(236,230,214,.07)" stroke-width="1"/>
+<circle cx="68.8" cy="450.4" r="3.2" fill="#e8c66a" opacity="0.92"/>
+<line x1="320" y1="320" x2="360.5" y2="209.2" stroke="rgba(236,230,214,.07)" stroke-width="1"/>
+<circle cx="360.5" cy="209.2" r="3.2" fill="#e8c66a" opacity="0.92"/>
+<line x1="320" y1="320" x2="386.0" y2="479.9" stroke="rgba(236,230,214,.07)" stroke-width="1"/>
+<circle cx="386.0" cy="479.9" r="4.4" fill="#e8c66a" opacity="1"/>
+<line x1="320" y1="320" x2="113.5" y2="223.4" stroke="rgba(236,230,214,.07)" stroke-width="1"/>
+<circle cx="113.5" cy="223.4" r="3.2" fill="#ff9f7a" opacity="0.92"/>
+<line x1="320" y1="320" x2="590.0" y2="235.3" stroke="rgba(236,230,214,.07)" stroke-width="1"/>
+<circle cx="590.0" cy="235.3" r="3.2" fill="#ff9f7a" opacity="0.92"/>
+<line x1="320" y1="320" x2="260.8" y2="422.1" stroke="rgba(236,230,214,.07)" stroke-width="1"/>
+<circle cx="260.8" cy="422.1" r="4.4" fill="#ff9f7a" opacity="1"/>
+<line x1="320" y1="320" x2="282.9" y2="151.0" stroke="rgba(236,230,214,.07)" stroke-width="1"/>
+<circle cx="282.9" cy="151.0" r="3.2" fill="#8cd2ff" opacity="0.92"/>
+<line x1="320" y1="320" x2="506.5" y2="451.1" stroke="rgba(236,230,214,.07)" stroke-width="1"/>
+<circle cx="506.5" cy="451.1" r="3.2" fill="#8cd2ff" opacity="0.92"/>
+<line x1="320" y1="320" x2="39.3" y2="356.4" stroke="rgba(236,230,214,.07)" stroke-width="1"/>
+<circle cx="39.3" cy="356.4" r="4.4" fill="#8cd2ff" opacity="1"/>
+<line x1="320" y1="320" x2="396.1" y2="229.8" stroke="rgba(236,230,214,.07)" stroke-width="1"/>
+<circle cx="396.1" cy="229.8" r="3.2" fill="#8be3b6" opacity="0.92"/>
+<line x1="320" y1="320" x2="327.1" y2="492.9" stroke="rgba(236,230,214,.07)" stroke-width="1"/>
+<circle cx="327.1" cy="492.9" r="3.2" fill="#8be3b6" opacity="0.92"/>
+<line x1="320" y1="320" x2="159.2" y2="158.4" stroke="rgba(236,230,214,.07)" stroke-width="1"/>
+<circle cx="159.2" cy="158.4" r="4.4" fill="#8be3b6" opacity="1"/>
+<line x1="320" y1="320" x2="602.7" y2="333.1" stroke="rgba(236,230,214,.07)" stroke-width="1"/>
+<circle cx="602.7" cy="333.1" r="3.2" fill="#f2e8c8" opacity="0.92"/>
+<line x1="320" y1="320" x2="229.4" y2="395.6" stroke="rgba(236,230,214,.07)" stroke-width="1"/>
+<circle cx="229.4" cy="395.6" r="3.2" fill="#f2e8c8" opacity="0.92"/>
+<line x1="320" y1="320" x2="343.1" y2="148.5" stroke="rgba(236,230,214,.07)" stroke-width="1"/>
+<circle cx="343.1" cy="148.5" r="4.4" fill="#f2e8c8" opacity="1"/>
+    </svg>
+    <div class="wrap">
+      <div class="hero-copy">
+        <p class="kicker">OPC · ONE PERSON COMPANY</p>
+        <h1>一個人，<br><span class="l2">請咗 <span class="hl">22 個 AI 員工</span></span></h1>
+        <p class="sub">唔使請人、唔使學寫程式。一套 AI 員工系統，22 個崗位、10+ 條流水線——出片、出圖、文案、報價、PPT、發佈、搵客、會計，用日常講話叫佢做嘢。</p>
+        <ul class="chips" aria-label="部門人數">
+          <li class="chip" style="--c:var(--c-mkt)">內容生產 10</li>
+          <li class="chip" style="--c:var(--c-sales)">客戶與發佈 3</li>
+          <li class="chip" style="--c:var(--c-it)">技術 3</li>
+          <li class="chip" style="--c:var(--c-fin)">財務 3</li>
+          <li class="chip" style="--c:var(--c-hq)">總部 3</li>
+        </ul>
+        <div class="cta-row">
+          <a class="btn primary" href="#signup">報名免費線上講座</a>
+          <a class="btn ghost" href="#video">睇 4 分鐘系統示範</a>
+        </div>
+        <p class="note">線上 Zoom · 每週三晚 8:00 ／ 線下限額場 · 名額有限</p>
       </div>
-      <div class="hero-cta">
-        <a class="pbtn primary" href="#signup">報名免費線上講座</a>
-        <a class="pbtn" href="#video">睇 4 分鐘系統示範</a>
-      </div>
-      <p class="note" style="margin-top:14px">線上 Zoom · 每週三晚 8:00 ／ 線下限額場 · 名額有限</p>
     </div>
-  </div>
+  </header>
 
   <!-- VIDEO -->
-  <div class="wrap sheetwrap deckled">
-    <div class="sheet" id="video">
-      <div class="k">System Demo</div>
+  <section class="section" id="video">
+    <div class="wrap reveal">
+      <p class="kicker">System Demo</p>
       <h2>睇一次真實操作</h2>
       <p class="lead">4 分 51 秒，睇清楚一個系統點樣做完成間公司：有咩部門、有邊 22 個員工、點樣分工。</p>
       <a class="ytcard" href="https://youtu.be/T8NwaAZzMiM" target="_blank" rel="noopener">
         <img src="https://i.ytimg.com/vi/T8NwaAZzMiM/maxresdefault.jpg" alt="OPC 一人公司 DFY 系統介紹（YouTube 影片）" loading="lazy">
-        <span class="ytplay">▶</span>
+        <span class="ytplay" aria-hidden="true">▶</span>
         <span class="ytgo">在 YouTube 觀看 ↗</span>
       </a>
-      <p class="note" style="margin-top:10px">影片連結：<a href="https://youtu.be/T8NwaAZzMiM" target="_blank" rel="noopener">https://youtu.be/T8NwaAZzMiM</a></p>
+      <p class="note">影片連結：<a href="https://youtu.be/T8NwaAZzMiM" target="_blank" rel="noopener">https://youtu.be/T8NwaAZzMiM</a></p>
     </div>
-  </div>
+  </section>
 
   <!-- SYSTEM -->
-  <div class="wrap sheetwrap deckled">
-    <div class="sheet">
-      <div class="k">The System</div>
-      <h2>22 個 AI 員工：逐個講清可以做咩</h2>
-      <div class="stats">
-        <div class="stat"><b>22</b><span>個 AI 員工（有崗位、有分工）</span></div>
-        <div class="stat"><b>10+</b><span>條流水線（一叫就自動跑）</span></div>
-        <div class="stat"><b>5</b><span>個部門（4 部門＋總部）</span></div>
+  <section class="section" id="system">
+    <div class="wrap">
+      <div class="reveal">
+        <p class="kicker">The System</p>
+        <h2>22 個 AI 員工：逐個講清可以做咩</h2>
+        <div class="stats"><div class="stat"><b>22</b><span>個 AI 員工（有崗位、有分工）</span></div>
+<div class="stat"><b>10+</b><span>條流水線（一叫就自動跑）</span></div>
+<div class="stat"><b>5</b><span>個部門（4 部門＋總部）</span></div></div>
       </div>
-      <div class="empdept">
-        <h3>內容生產<small>MARKETING · 10 個</small></h3>
-        <div class="emplist">
-        <div class="emp">
-          <div class="nm"><b>剪片</b><span>剪接、清 dead air、字幕、配樂、出片（Palmier Pro）</span></div>
-          <div class="q">「幫我剪條 10 分鐘片，清走停頓同口水，加字幕同配樂」</div>
-          <div class="d"><b>交出：</b>成片 mp4、SRT 字幕、時長／聲畫對齊驗收結果</div>
-        </div>
-        <div class="emp">
-          <div class="nm"><b>口播</b><span>口播稿、TTS 配音、Lipsync 出片</span></div>
-          <div class="q">「將呢段稿做成粵語口播片」</div>
-          <div class="d"><b>交出：</b>口播 mp4（嘴型對好）、配音 mp3、比例／時長驗收結果</div>
-        </div>
-        <div class="emp">
-          <div class="nm"><b>數字人</b><span>9:16 粵語數字人口播廣告：首幀、短片、對嘴</span></div>
-          <div class="q">「用主角圖＋產品圖，做一條 12 秒內粵語口播廣告」</div>
-          <div class="d"><b>交出：</b>9:16 成片、首幀圖、成本報價、交付檢查清單</div>
-        </div>
-        <div class="emp">
-          <div class="nm"><b>短視頻</b><span>長片揀精彩位、切 9:16、加字幕、出 Shorts、排程</span></div>
-          <div class="q">「將呢條長片剪 3–8 條 Shorts」</div>
-          <div class="d"><b>交出：</b>Shorts mp4（9:16＋粵語繁中字幕）、每條時間碼／標題 draft 清單、上載連結（unlisted，批後 public）</div>
-        </div>
-        <div class="emp">
-          <div class="nm"><b>普通話版</b><span>粵語片逐句轉普通話：換聲＋字幕</span></div>
-          <div class="q">「將呢條粵語片出一個普通話版」</div>
-          <div class="d"><b>交出：</b>普通話版 mp4（簡體字幕）、60 秒逐句對照樣本</div>
-        </div>
-        <div class="emp">
-          <div class="nm"><b>PPT 簡報</b><span>網頁版 PPT、.pptx、圖表、講稿備註</span></div>
-          <div class="q">「將呢份資料做成 10 頁 PPT」</div>
-          <div class="d"><b>交出：</b>單檔 HTML PPT 或 .pptx、圖表、講稿備註（可選）</div>
-        </div>
-        <div class="emp">
-          <div class="nm"><b>做圖／海報</b><span>海報、keyvisual、封面；GoMan 活動頁設定</span></div>
-          <div class="q">「出一張 9:16＋1:1 活動海報，順便開埋 GoMan 活動頁」</div>
-          <div class="d"><b>交出：</b>9:16 及 1:1 圖檔、GoMan 活動頁（設定好）、活動 public_url</div>
-        </div>
-        <div class="emp">
-          <div class="nm"><b>Seminar 文案</b><span>活動全套文字：標題、社交、Email、WhatsApp、排期表</span></div>
-          <div class="q">「幫我寫呢場 seminar 嘅全套宣傳文案」</div>
-          <div class="d"><b>交出：</b>caption-social／linkedin／x、long-copy、email、whatsapp、manifest、checklist</div>
-        </div>
-        <div class="emp">
-          <div class="nm"><b>頻道影片</b><span>AI Shark 講故事頻道：分鏡、2D 動畫、白板動畫、上片</span></div>
-          <div class="q">「將呢個故事做成 AI Shark 片」</div>
-          <div class="d"><b>交出：</b>分鏡腳本、成片 mp4、封面、YouTube 上載（draft／排期）</div>
-        </div>
-        <div class="emp">
-          <div class="nm"><b>節慶影片</b><span>農曆新年 FB 影片一條龍：腳本、出片、封面、文案</span></div>
-          <div class="q">「幫我出今年 CNY 嘅 FB 片」</div>
-          <div class="d"><b>交出：</b>腳本分鏡表、成片 mp4、封面圖、FB 文案（draft）</div>
-        </div>
-        </div>
-      </div>
-      <div class="empdept">
-        <h3>客戶與發佈<small>SALES · 3 個</small></h3>
-        <div class="emplist">
-        <div class="emp">
-          <div class="nm"><b>搵客 Email</b><span>名單、睇網站、開發信、跟進；讀 Zo 每日 pipeline 結果</span></div>
-          <div class="q">「幫我睇今個星期搵客 pipeline 跑到邊、邊個卡住」</div>
-          <div class="d"><b>交出：</b>進度報告（batch／名單數／demo／寄出／回覆／樽頸）、卡點建議</div>
-        </div>
-        <div class="emp">
-          <div class="nm"><b>多渠道發佈</b><span>一條片走完：GoMan 專欄、FB／IG／Threads／LinkedIn、WhatsApp 群發</span></div>
-          <div class="q">「將呢條 YouTube 片發去全部渠道」</div>
-          <div class="d"><b>交出：</b>GoMan 專欄文章（public_url）、各平台貼文 URL、WhatsApp 群發成功／失敗群數＋覆蓋人數、發佈報告</div>
-        </div>
-        <div class="emp">
-          <div class="nm"><b>圖文發佈</b><span>YouTube 上載、1:1 圖文帖、跨平台發佈、置頂留言稿</span></div>
-          <div class="q">「幫我上載呢條片去 YouTube，再出圖文帖」</div>
-          <div class="d"><b>交出：</b>YouTube videoId／連結／privacyStatus、1:1 圖、三平台文案、各平台 URL、置頂留言稿</div>
-        </div>
-        </div>
-      </div>
-      <div class="empdept">
-        <h3>技術<small>IT · 3 個</small></h3>
-        <div class="emplist">
-        <div class="emp">
-          <div class="nm"><b>技術支援</b><span>系統、工具、權限、出錯排查</span></div>
-          <div class="q">「我個工具用唔到，幫我查」</div>
-          <div class="d"><b>交出：</b>問題原因、修復結果／workaround、下一步建議</div>
-        </div>
-        <div class="emp">
-          <div class="nm"><b>介面調整</b><span>DSH 介面：加頁面、分頁、按鈕、整理 UI</span></div>
-          <div class="q">「喺 DSH 加一個睇數分頁／搬個按鈕」</div>
-          <div class="d"><b>交出：</b>改動檔案清單（全路徑）、實測結果、你需要做嘅一步（例如重啟 DSH）</div>
-        </div>
-        <div class="emp">
-          <div class="nm"><b>雲端管理</b><span>Zo Computer：檔案、服務、網站、排程、已接駁 app</span></div>
-          <div class="q">「幫我喺 Zo 開個網頁／查 server 狀態／改排程」</div>
-          <div class="d"><b>交出：</b>改動結果、檔案路徑／服務狀態、網站 public_url</div>
-        </div>
-        </div>
-      </div>
-      <div class="empdept">
-        <h3>財務<small>FINANCE · 3 個</small></h3>
-        <div class="emplist">
-        <div class="emp">
-          <div class="nm"><b>會計記帳</b><span>讀 WhatsApp 單據／訊息、開發票、對帳、月結、異常預警</span></div>
-          <div class="q">「幫我睇 WhatsApp 有咩單、開返張發票」</div>
-          <div class="d"><b>交出：</b>發票（Lemon Invoice）、帳目快照（總單數／未收總額／逾期清單）、月結表、異常清單</div>
-        </div>
-        <div class="emp">
-          <div class="nm"><b>定價</b><span>Package 分層、價位建議、改價 diff</span></div>
-          <div class="q">「幫我重新設計 OPC DFY package 分層」</div>
-          <div class="d"><b>交出：</b>package 表、價位建議＋理據、改動 diff、更新清單</div>
-        </div>
-        <div class="emp">
-          <div class="nm"><b>報價</b><span>報價書草案：Scope、逐項報價、工期、客戶確認稿</span></div>
-          <div class="q">「幫我出一份學校網站報價書」</div>
-          <div class="d"><b>交出：</b>報價書（客戶版／內部版）、Scope 逐項確認表、工期與付款條款、三方比較（如需要）</div>
-        </div>
-        </div>
-      </div>
-      <div class="empdept">
-        <h3>總部<small>HQ · 3 個</small></h3>
-        <div class="emplist">
-        <div class="emp">
-          <div class="nm"><b>統籌派工</b><span>拆工、派工、驗收、對外決定</span></div>
-          <div class="q">「幫我將呢個 project 拆開分畀各部門、跟到出街」</div>
-          <div class="d"><b>交出：</b>分派清單、進度／驗收報告、最終成果連結／檔案</div>
-        </div>
-        <div class="emp">
-          <div class="nm"><b>秘書／HR</b><span>提醒、匯報、查崗、催辦升級</span></div>
-          <div class="q">「我而家邊個員工等緊我批／邊個卡住？」</div>
-          <div class="d"><b>交出：</b>待辦／卡點／等批清單、查崗報告、升級建議</div>
-        </div>
-        <div class="emp">
-          <div class="nm"><b>需求逼問</b><span>開工前問清範圍、完成定義、驗收方法、寫規格</span></div>
-          <div class="q">「幫我開工前問清呢件事要點做」</div>
-          <div class="d"><b>交出：</b>一頁規格（做乜／唔做乜／完成定義／驗收方法／限制／負責人）、已拍板決定清單</div>
-        </div>
-        </div>
-      </div>
-      <p class="lead" style="margin:20px 0 0">10+ 條流水線：影片、Shorts、普通話版、口播、海報、PPT、多渠道發佈、搵客 Email、報價、會計、Seminar 文案——全部都喺同一個介面，叫一聲就開工。</p>
+      <div class="depts"><details class="dept" style="--dc:var(--c-mkt)" open><summary><span class="dc" aria-hidden="true"></span><span class="dept-title">內容生產</span><span class="meta">MARKETING · 10 個</span><span class="chev" aria-hidden="true"></span></summary><div class="emplist"><article class="emp"><div class="nm"><b>剪片</b><span>剪接、清 dead air、字幕、配樂、出片（Palmier Pro）</span></div><p class="q">「幫我剪條 10 分鐘片，清走停頓同口水，加字幕同配樂」</p><p class="d"><b>交出：</b>成片 mp4、SRT 字幕、時長／聲畫對齊驗收結果</p></article>
+<article class="emp"><div class="nm"><b>口播</b><span>口播稿、TTS 配音、Lipsync 出片</span></div><p class="q">「將呢段稿做成粵語口播片」</p><p class="d"><b>交出：</b>口播 mp4（嘴型對好）、配音 mp3、比例／時長驗收結果</p></article>
+<article class="emp"><div class="nm"><b>數字人</b><span>9:16 粵語數字人口播廣告：首幀、短片、對嘴</span></div><p class="q">「用主角圖＋產品圖，做一條 12 秒內粵語口播廣告」</p><p class="d"><b>交出：</b>9:16 成片、首幀圖、成本報價、交付檢查清單</p></article>
+<article class="emp"><div class="nm"><b>短視頻</b><span>長片揀精彩位、切 9:16、加字幕、出 Shorts、排程</span></div><p class="q">「將呢條長片剪 3–8 條 Shorts」</p><p class="d"><b>交出：</b>Shorts mp4（9:16＋粵語繁中字幕）、每條時間碼／標題 draft 清單、上載連結（unlisted，批後 public）</p></article>
+<article class="emp"><div class="nm"><b>普通話版</b><span>粵語片逐句轉普通話：換聲＋字幕</span></div><p class="q">「將呢條粵語片出一個普通話版」</p><p class="d"><b>交出：</b>普通話版 mp4（簡體字幕）、60 秒逐句對照樣本</p></article>
+<article class="emp"><div class="nm"><b>PPT 簡報</b><span>網頁版 PPT、.pptx、圖表、講稿備註</span></div><p class="q">「將呢份資料做成 10 頁 PPT」</p><p class="d"><b>交出：</b>單檔 HTML PPT 或 .pptx、圖表、講稿備註（可選）</p></article>
+<article class="emp"><div class="nm"><b>做圖／海報</b><span>海報、keyvisual、封面；GoMan 活動頁設定</span></div><p class="q">「出一張 9:16＋1:1 活動海報，順便開埋 GoMan 活動頁」</p><p class="d"><b>交出：</b>9:16 及 1:1 圖檔、GoMan 活動頁（設定好）、活動 public_url</p></article>
+<article class="emp"><div class="nm"><b>Seminar 文案</b><span>活動全套文字：標題、社交、Email、WhatsApp、排期表</span></div><p class="q">「幫我寫呢場 seminar 嘅全套宣傳文案」</p><p class="d"><b>交出：</b>caption-social／linkedin／x、long-copy、email、whatsapp、manifest、checklist</p></article>
+<article class="emp"><div class="nm"><b>頻道影片</b><span>AI Shark 講故事頻道：分鏡、2D 動畫、白板動畫、上片</span></div><p class="q">「將呢個故事做成 AI Shark 片」</p><p class="d"><b>交出：</b>分鏡腳本、成片 mp4、封面、YouTube 上載（draft／排期）</p></article>
+<article class="emp"><div class="nm"><b>節慶影片</b><span>農曆新年 FB 影片一條龍：腳本、出片、封面、文案</span></div><p class="q">「幫我出今年 CNY 嘅 FB 片」</p><p class="d"><b>交出：</b>腳本分鏡表、成片 mp4、封面圖、FB 文案（draft）</p></article></div></details><details class="dept" style="--dc:var(--c-sales)"><summary><span class="dc" aria-hidden="true"></span><span class="dept-title">客戶與發佈</span><span class="meta">SALES · 3 個</span><span class="chev" aria-hidden="true"></span></summary><div class="emplist"><article class="emp"><div class="nm"><b>搵客 Email</b><span>名單、睇網站、開發信、跟進；讀 Zo 每日 pipeline 結果</span></div><p class="q">「幫我睇今個星期搵客 pipeline 跑到邊、邊個卡住」</p><p class="d"><b>交出：</b>進度報告（batch／名單數／demo／寄出／回覆／樽頸）、卡點建議</p></article>
+<article class="emp"><div class="nm"><b>多渠道發佈</b><span>一條片走完：GoMan 專欄、FB／IG／Threads／LinkedIn、WhatsApp 群發</span></div><p class="q">「將呢條 YouTube 片發去全部渠道」</p><p class="d"><b>交出：</b>GoMan 專欄文章（public_url）、各平台貼文 URL、WhatsApp 群發成功／失敗群數＋覆蓋人數、發佈報告</p></article>
+<article class="emp"><div class="nm"><b>圖文發佈</b><span>YouTube 上載、1:1 圖文帖、跨平台發佈、置頂留言稿</span></div><p class="q">「幫我上載呢條片去 YouTube，再出圖文帖」</p><p class="d"><b>交出：</b>YouTube videoId／連結／privacyStatus、1:1 圖、三平台文案、各平台 URL、置頂留言稿</p></article></div></details><details class="dept" style="--dc:var(--c-it)"><summary><span class="dc" aria-hidden="true"></span><span class="dept-title">技術</span><span class="meta">IT · 3 個</span><span class="chev" aria-hidden="true"></span></summary><div class="emplist"><article class="emp"><div class="nm"><b>技術支援</b><span>系統、工具、權限、出錯排查</span></div><p class="q">「我個工具用唔到，幫我查」</p><p class="d"><b>交出：</b>問題原因、修復結果／workaround、下一步建議</p></article>
+<article class="emp"><div class="nm"><b>介面調整</b><span>DSH 介面：加頁面、分頁、按鈕、整理 UI</span></div><p class="q">「喺 DSH 加一個睇數分頁／搬個按鈕」</p><p class="d"><b>交出：</b>改動檔案清單（全路徑）、實測結果、你需要做嘅一步（例如重啟 DSH）</p></article>
+<article class="emp"><div class="nm"><b>雲端管理</b><span>Zo Computer：檔案、服務、網站、排程、已接駁 app</span></div><p class="q">「幫我喺 Zo 開個網頁／查 server 狀態／改排程」</p><p class="d"><b>交出：</b>改動結果、檔案路徑／服務狀態、網站 public_url</p></article></div></details><details class="dept" style="--dc:var(--c-fin)"><summary><span class="dc" aria-hidden="true"></span><span class="dept-title">財務</span><span class="meta">FINANCE · 3 個</span><span class="chev" aria-hidden="true"></span></summary><div class="emplist"><article class="emp"><div class="nm"><b>會計記帳</b><span>讀 WhatsApp 單據／訊息、開發票、對帳、月結、異常預警</span></div><p class="q">「幫我睇 WhatsApp 有咩單、開返張發票」</p><p class="d"><b>交出：</b>發票（Lemon Invoice）、帳目快照（總單數／未收總額／逾期清單）、月結表、異常清單</p></article>
+<article class="emp"><div class="nm"><b>定價</b><span>Package 分層、價位建議、改價 diff</span></div><p class="q">「幫我重新設計 OPC DFY package 分層」</p><p class="d"><b>交出：</b>package 表、價位建議＋理據、改動 diff、更新清單</p></article>
+<article class="emp"><div class="nm"><b>報價</b><span>報價書草案：Scope、逐項報價、工期、客戶確認稿</span></div><p class="q">「幫我出一份學校網站報價書」</p><p class="d"><b>交出：</b>報價書（客戶版／內部版）、Scope 逐項確認表、工期與付款條款、三方比較（如需要）</p></article></div></details><details class="dept" style="--dc:var(--c-hq)"><summary><span class="dc" aria-hidden="true"></span><span class="dept-title">總部</span><span class="meta">HQ · 3 個</span><span class="chev" aria-hidden="true"></span></summary><div class="emplist"><article class="emp"><div class="nm"><b>統籌派工</b><span>拆工、派工、驗收、對外決定</span></div><p class="q">「幫我將呢個 project 拆開分畀各部門、跟到出街」</p><p class="d"><b>交出：</b>分派清單、進度／驗收報告、最終成果連結／檔案</p></article>
+<article class="emp"><div class="nm"><b>秘書／HR</b><span>提醒、匯報、查崗、催辦升級</span></div><p class="q">「我而家邊個員工等緊我批／邊個卡住？」</p><p class="d"><b>交出：</b>待辦／卡點／等批清單、查崗報告、升級建議</p></article>
+<article class="emp"><div class="nm"><b>需求逼問</b><span>開工前問清範圍、完成定義、驗收方法、寫規格</span></div><p class="q">「幫我開工前問清呢件事要點做」</p><p class="d"><b>交出：</b>一頁規格（做乜／唔做乜／完成定義／驗收方法／限制／負責人）、已拍板決定清單</p></article></div></details></div>
+      <p class="lead closing reveal">10+ 條流水線：影片、Shorts、普通話版、口播、海報、PPT、多渠道發佈、搵客 Email、報價、會計、Seminar 文案——全部都喺同一個介面，叫一聲就開工。</p>
     </div>
-  </div>
+  </section>
 
   <!-- TESTIMONIALS -->
-  <div class="wrap sheetwrap deckled">
-    <div class="sheet" id="story">
-      <div class="k">User Story</div>
+  <section class="section" id="story">
+    <div class="wrap reveal">
+      <p class="kicker">User Story</p>
       <h2>用家分享</h2>
-      <div class="stories">
-        <figure class="shot"><img src="https://opc-landing-assets.vercel.app/falco.jpg" alt="Falco Goman OPC 用家分享"></figure>
-        <figure class="shot"><img src="https://opc-landing-assets.vercel.app/matthew.jpg" alt="Matthew Bunny OPC 用家分享"></figure>
-        <figure class="shot"><img src="https://opc-landing-assets.vercel.app/alex_masked.jpg" alt="Alex Mak OPC 用家分享"></figure>
-        <figure class="shot"><img src="https://opc-landing-assets.vercel.app/patrick.jpg" alt="Patrick OPC 用家分享"></figure>
-      </div>
+      <div class="stories"><figure class="shot"><img src="https://opc-landing-assets.vercel.app/falco.jpg" alt="Falco Goman OPC 用家分享" loading="lazy" tabindex="0" role="button" aria-label="放大：Falco Goman OPC 用家分享"></figure>
+<figure class="shot"><img src="https://opc-landing-assets.vercel.app/matthew.jpg" alt="Matthew Bunny OPC 用家分享" loading="lazy" tabindex="0" role="button" aria-label="放大：Matthew Bunny OPC 用家分享"></figure>
+<figure class="shot"><img src="https://opc-landing-assets.vercel.app/alex_masked.jpg" alt="Alex Mak OPC 用家分享" loading="lazy" tabindex="0" role="button" aria-label="放大：Alex Mak OPC 用家分享"></figure>
+<figure class="shot"><img src="https://opc-landing-assets.vercel.app/patrick.jpg" alt="Patrick OPC 用家分享" loading="lazy" tabindex="0" role="button" aria-label="放大：Patrick OPC 用家分享"></figure></div>
     </div>
-  </div>
+  </section>
 
   <!-- FAQ -->
-  <div class="wrap sheetwrap deckled">
-    <div class="sheet">
-      <div class="k">FAQ</div>
+  <section class="section" id="faq">
+    <div class="wrap reveal">
+      <p class="kicker">FAQ</p>
       <h2>常見問題</h2>
-      <div style="margin-top:14px">
-        <details><summary>我唔識技術，裝得到嗎？</summary><p>得。代設方案係我親手幫你裝好；自學課程有 14 步安裝包，逐步跟住做。</p></details>
-        <details><summary>同 ChatGPT 有咩分別？</summary><p>ChatGPT 係一個對話框，你要自己記住每一步。呢度係一隊 22 個有崗位、有分工嘅 AI 員工，同一個介面。</p></details>
-        <details><summary>22 個 AI 員工係咩？</summary><p>四個部門＋一個總部：內容生產 10、客戶與發佈 3、技術 3、財務 3、總部 3。</p></details>
-        <details><summary>開始有邊兩個方法？</summary><p>兩個方法：你自己跟 14 步安裝包裝（自學），或者我幫你安裝、設定、用你素材跑通一次（代設，限 10 個）。</p></details>
-      </div>
+      <div class="faq"><details><summary>我唔識技術，裝得到嗎？</summary><p>得。代設方案係我親手幫你裝好；自學課程有 10 步安裝包，逐步跟住做。</p></details>
+<details><summary>同 ChatGPT 有咩分別？</summary><p>ChatGPT 係一個對話框，你要自己記住每一步。呢度係一隊 22 個有崗位、有分工嘅 AI 員工，同一個介面。</p></details>
+<details><summary>22 個 AI 員工係咩？</summary><p>四個部門＋一個總部：內容生產 10、客戶與發佈 3、技術 3、財務 3、總部 3。</p></details>
+<details><summary>開始有邊兩個方法？</summary><p>兩個方法：你自己跟 10 步安裝包裝（自學），或者我幫你安裝、設定、用你素材跑通一次（代設，限 10 個）。</p></details></div>
     </div>
-  </div>
+  </section>
 
   <!-- PRICING -->
-  <div class="wrap sheetwrap deckled">
-    <div class="sheet">
-      <div class="k">Two Ways To Start</div>
+  <section class="section" id="pricing">
+    <div class="wrap reveal">
+      <p class="kicker">Two Ways To Start</p>
       <h2>你想點開始？</h2>
-      <div class="plans">
-        <div class="plan hot">
-          <span class="tag">限 10 個 · 我幫你裝</span>
-          <h3>代設（Done For You）</h3>
-          <p class="d">我幫你安裝、設定、用你素材跑通一次。</p>
-          <ul>
-            <li>系統安裝及設定</li>
-            <li>Bot 團隊按你業務命名</li>
-            <li>用你素材跑通一次：1 條長片＋3 平台文案</li>
-            <li>30 日支援</li>
-          </ul>
-        </div>
-        <div class="plan">
-          <span class="tag alt">自己裝</span>
-          <h3>自學／自裝課程</h3>
-          <p class="d">跟 14 步安裝包，一步一步自己裝。</p>
-          <ul>
-            <li>14 步安裝包</li>
-            <li>10 Skills</li>
-            <li>舊生一年內免費更新</li>
-          </ul>
-        </div>
-      </div>
+      <div class="plans"><div class="plan hot"><span class="tag">限 10 個 · 我幫你裝</span><h3>代設（Done For You）</h3><p class="d">我幫你安裝、設定、用你素材跑通一次。</p><ul><li>系統安裝及設定</li><li>Bot 團隊按你業務命名</li><li>用你素材跑通一次：1 條長片＋3 平台文案</li><li>30 日支援</li></ul></div>
+<div class="plan"><span class="tag">自己裝</span><h3>自學／自裝課程</h3><p class="d">跟 10 步安裝包，一步一步自己裝。</p><ul><li>10 步安裝包</li><li>10 Skills</li><li>舊生一年內免費更新</li></ul></div></div>
     </div>
-  </div>
+  </section>
 
   <!-- SIGNUP -->
-  <div class="wrap sheetwrap deckled">
-    <div class="sheet" id="signup">
+  <section class="section" id="signup">
+    <div class="wrap signup reveal">
       <div class="form-box">
         <h3>報名免費線上講座</h3>
         <p class="fs">每週三晚 8:00（Zoom）。填完會用 WhatsApp 發連結畀你。</p>
-        <form id="f" onsubmit="return go('線上講座');">
-          <div class="field"><label>姓名</label><input id="name" required placeholder="點稱呼你？"></div>
-          <div class="field"><label>WhatsApp 號碼</label><input id="wa" required inputmode="tel" placeholder="例如 9123 4567"></div>
-          <div class="field"><label>Email</label><input id="em" type="email" required placeholder="you@email.com"></div>
-          <button class="pbtn primary" type="submit">立即報名</button>
-        </form>
         <p class="form-note">提交後會開啟 WhatsApp，幫你把資料填好發畀我們。</p>
       </div>
+      <form id="f" class="form-box" onsubmit="return go('線上講座');">
+        <div class="field"><label for="name">姓名</label><input id="name" required placeholder="點稱呼你？" autocomplete="name"></div>
+        <div class="field"><label for="wa">WhatsApp 號碼</label><input id="wa" required inputmode="tel" placeholder="例如 9123 4567" autocomplete="tel"></div>
+        <div class="field"><label for="em">Email</label><input id="em" type="email" required placeholder="you@email.com" autocomplete="email"></div>
+        <button class="btn primary" type="submit">立即報名</button>
+      </form>
     </div>
-  </div>
-
+  </section>
 </main>
 
 <footer>
   <div class="wrap">
     <p>LION AI LIMITED　獅子智能有限公司</p>
-    <p style="margin-top:6px"><a href="https://lion88.ai">lion88.ai</a>　｜　<a href="mailto:bruce@lion88.ai">bruce@lion88.ai</a></p>
+    <p><a href="https://lion88.ai">lion88.ai</a>　｜　<a href="mailto:bruce@lion88.ai">bruce@lion88.ai</a></p>
   </div>
 </footer>
 
-<script>
-/* ---------- 報名表 → WhatsApp ---------- */
-var WHATSAPP = "85253658811";
-function go(kind){
-  var n = document.getElementById('name').value.trim();
-  var w = document.getElementById('wa').value.trim();
-  var e = document.getElementById('em').value.trim();
-  var msg = "我想報名：" + kind + "\n姓名：" + n + "\nWhatsApp：" + w + "\nEmail：" + e;
-  window.open("https://wa.me/" + WHATSAPP + "?text=" + encodeURIComponent(msg), "_blank");
-  return false;
-}
-document.getElementById('f').addEventListener('submit', function(){
-  if (window.fbq) { fbq('track','Lead'); }
-}, true);
+<div class="lightbox" id="lightbox" hidden>
+  <button type="button" id="lb-close" aria-label="關閉">✕</button>
+  <img id="lb-img" src="" alt="">
+</div>
 
-/* ---------- Papercraft：紙邊（torn edge） ---------- */
-(function(){
-  function rng(seed){
-    return function(){
-      seed |= 0; seed = seed + 0x6D2B79F5 | 0;
-      var t = Math.imul(seed ^ seed >>> 15, 1 | seed);
-      t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t;
-      return ((t ^ t >>> 14) >>> 0) / 4294967296;
-    };
-  }
-  function tear(el, seed){
-    var W = el.offsetWidth, H = el.offsetHeight;
-    if (!W || !H) return;
-    var amp = Math.max(2, Math.min(5, Math.min(W, H) * 0.008));
-    var step = 22, r = rng(seed), pts = [], x, y;
-    for (x = 0; x < W; x += step) pts.push([x, r() * amp]);
-    for (y = 0; y < H; y += step) pts.push([W - r() * amp, y]);
-    for (x = W; x > 0; x -= step) pts.push([x, H - r() * amp]);
-    for (y = H; y > 0; y -= step) pts.push([r() * amp, y]);
-    el.style.clipPath = 'polygon(' + pts.map(function(p){
-      return (p[0] / W * 100).toFixed(2) + '% ' + (p[1] / H * 100).toFixed(2) + '%';
-    }).join(',') + ')';
-  }
-  var sheets = document.querySelectorAll('.deckled .sheet');
-  if (!sheets.length) return;
-  sheets.forEach(function(el, i){ tear(el, 17 + i * 31); });
-  if ('ResizeObserver' in window){
-    var ro = new ResizeObserver(function(entries){
-      entries.forEach(function(e){ tear(e.target, 17 + Array.prototype.indexOf.call(sheets, e.target) * 31); });
-    });
-    sheets.forEach(function(el){ ro.observe(el); });
-  }
-})();
-
-</script>
+<script src="v2.js"></script>
 </body>
 </html>
