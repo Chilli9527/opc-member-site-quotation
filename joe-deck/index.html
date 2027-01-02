@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>P90 × OPC 加盟方案｜Olylife × Joe 哥團隊 × AI Lion</title>
+<meta name="description" content="P90 × OPC 加盟方案：產品、制度、培訓、AI 支援，一次過齊。">
+<meta property="og:title" content="P90 × OPC 加盟方案">
+<meta property="og:description" content="產品・制度・培訓・AI 支援，一次過齊。">
+<meta property="og:image" content="https://joe-deck-assets.vercel.app/p90plus.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@500;700;900&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --bg:#060a09;--ink:#f4f1ea;--mute:#a7b1aa;--dim:#6f7b74;
+  --line:rgba(244,241,234,.14);--line2:rgba(244,241,234,.08);
+  --gold:#e2b661;--green:#52d488;--green2:#1d7a49;--cyan:#6ee7d4;
+  --serif:Georgia,"Noto Serif TC","Songti TC","PMingLiU",serif;
+  --sans:"Helvetica Neue",Arial,"Noto Sans TC","PingFang TC",sans-serif;
+}
+html,body{height:100%}
+body{background:var(--bg);color:var(--ink);font-family:var(--serif);overflow:hidden;line-height:1.5;-webkit-font-smoothing:antialiased}
+.deck{position:relative;width:100vw;height:100vh;overflow:hidden}
+.slide{position:absolute;inset:0;display:none;flex-direction:column;justify-content:center;overflow:hidden;
+  padding:clamp(26px,5.2vh,64px) clamp(22px,5.5vw,96px) clamp(52px,8vh,78px);
+  background:radial-gradient(1100px 620px at 74% -12%,rgba(46,150,88,.22),transparent 62%),
+             radial-gradient(900px 560px at -5% 112%,rgba(226,182,97,.10),transparent 60%),var(--bg);
+}
+.slide.tech{background:radial-gradient(1100px 620px at 78% -12%,rgba(94,234,212,.14),transparent 62%),
+             radial-gradient(900px 560px at -5% 112%,rgba(226,182,97,.08),transparent 60%),var(--bg);}
+.slide.active{display:flex}
+
+.eyebrow{font-family:var(--sans);font-size:clamp(9px,1.02vw,12.5px);letter-spacing:.26em;text-transform:uppercase;color:var(--gold);
+  display:flex;align-items:center;gap:12px;margin-bottom:clamp(10px,2vh,20px);font-weight:600}
+.eyebrow:before{content:"";width:26px;height:1px;background:currentColor;opacity:.7}
+h2{font-size:clamp(26px,4.2vw,58px);line-height:1.14;font-weight:700;letter-spacing:-.01em;margin-bottom:clamp(12px,2.2vh,22px)}
+.lead{font-size:clamp(13px,1.42vw,19px);color:var(--mute);line-height:1.65;max-width:66ch}
+.after{font-size:clamp(13px,1.38vw,18px);color:var(--ink);margin-top:clamp(14px,2.6vh,26px);line-height:1.6}
+.after b{color:var(--gold);font-weight:700}
+.mini{font-size:clamp(10px,1.02vw,13px);color:var(--dim);line-height:1.6;margin-top:12px}
+
+.card{border:1px solid var(--line);border-radius:14px;padding:clamp(14px,1.9vw,24px);
+  background:linear-gradient(180deg,rgba(255,255,255,.05),rgba(255,255,255,.015))}
+.card .num{font-family:var(--sans);font-size:clamp(9px,.95vw,11.5px);letter-spacing:.22em;color:var(--gold);margin-bottom:10px;font-weight:600}
+.card h3{font-size:clamp(16px,1.75vw,24px);line-height:1.3;margin-bottom:8px;font-weight:700}
+.card p{font-size:clamp(12px,1.12vw,15.5px);color:var(--mute);line-height:1.62}
+.card p b{color:var(--ink)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.chips span{font-family:var(--sans);font-size:clamp(10px,.98vw,12.5px);letter-spacing:.04em;color:var(--ink);
+  border:1px solid var(--line);border-radius:999px;padding:6px 12px;background:rgba(255,255,255,.03)}
+.chips.sm span{font-size:clamp(9px,.9vw,11.5px);padding:4px 9px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(10px,1.5vw,20px)}
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(10px,1.4vw,18px)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:clamp(12px,1.8vw,26px);align-items:center}
+
+/* ---------- COVER ---------- */
+.s1{justify-content:center;align-items:center;text-align:center;padding-left:6vw;padding-right:6vw}
+.s1:before,.s1:after{content:"";position:absolute;left:0;right:0;height:7.5vh;background:#000;z-index:2}
+.s1:before{top:0}.s1:after{bottom:0}
+.cover-brand{font-family:var(--sans);font-size:clamp(10px,1.1vw,13.5px);letter-spacing:.32em;color:var(--mute);margin-bottom:clamp(14px,3vh,32px)}
+.cover-brand b{color:var(--gold);font-weight:400;margin:0 .35em}
+.cover-kicker{font-family:var(--sans);font-size:clamp(14px,1.9vw,26px);letter-spacing:.34em;color:var(--gold);margin-bottom:clamp(6px,1.2vh,12px)}
+.s1 h1{font-size:clamp(56px,10.5vw,168px);line-height:1.02;font-weight:700;letter-spacing:.02em;color:var(--ink);padding:0 .06em}
+.cover-rule{width:min(46vw,420px);height:1px;margin:clamp(10px,2vh,22px) auto;
+  background:linear-gradient(90deg,transparent,rgba(226,182,97,.9),transparent)}
+.cover-sub{font-size:clamp(14px,1.7vw,22px);color:var(--ink);letter-spacing:.06em}
+.cover-sub span{color:var(--gold);display:inline-block;margin-left:.5em}
+.cover-foot{position:absolute;left:0;right:0;bottom:2.6vh;font-family:var(--sans);font-size:clamp(9px,.9vw,11.5px);
+  letter-spacing:.3em;color:#8b8579;z-index:3}
+
+/* ---------- S3 COMPANY ---------- */
+.logo-card{display:flex;flex-direction:column;justify-content:center}
+.logo{height:clamp(44px,5vw,70px);width:auto;background:#fff;border-radius:10px;padding:8px 14px;margin-bottom:14px;align-self:flex-start;max-width:100%}
+.pricelist{list-style:none;display:flex;flex-direction:column}
+.pricelist li{display:flex;justify-content:space-between;gap:12px;padding:clamp(6px,.92vh,11px) 0;border-bottom:1px solid var(--line2);font-size:clamp(12px,1.15vw,15.5px)}
+.pricelist li:last-child{border-bottom:0}
+.pricelist li b{font-weight:700;color:var(--ink);white-space:nowrap}
+.pricelist i{font-style:normal;color:var(--dim);font-size:.84em;margin-left:6px}
+
+/* ---------- S4 PRODUCT ---------- */
+.img-card{padding:8px;background:#fff;border-color:rgba(255,255,255,.22)}
+.img-card img{display:block;width:100%;height:auto;border-radius:8px}
+.bigprice{font-size:clamp(14px,1.6vw,21px);color:var(--mute);line-height:1.8}
+.bigprice b{color:var(--gold);font-size:1.15em}
+.bigprice i{font-style:normal;color:var(--dim);font-size:.82em}
+
+/* ---------- S5 TESTIMONIALS ---------- */
+.quote p{font-size:clamp(14px,1.5vw,21px);color:var(--ink);line-height:1.6}
+.qm{font-size:clamp(30px,3.4vw,48px);line-height:1;color:var(--gold);margin-bottom:4px}
+.who{margin-top:12px;font-family:var(--sans);font-size:clamp(10px,.95vw,12px);letter-spacing:.12em;color:var(--dim)}
+
+/* ---------- S6 SYSTEM ---------- */
+.levels{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(10px,1.5vw,20px);margin-top:clamp(16px,3vh,30px)}
+.lvl{border:1px solid var(--line);border-radius:14px;padding:clamp(14px,1.9vw,24px);
+  background:linear-gradient(180deg,rgba(255,255,255,.05),rgba(255,255,255,.015));display:flex;flex-direction:column;gap:6px}
+.lvl b{font-size:clamp(26px,3.4vw,48px);color:var(--gold);line-height:1;font-weight:700}
+.lvl span{font-size:clamp(11px,1.1vw,15px);color:var(--mute)}
+
+/* ---------- S7 PLANS ---------- */
+.plans{display:grid;grid-template-columns:1fr 1fr;gap:clamp(12px,1.8vw,26px)}
+.plan{border:1px solid var(--line);border-radius:16px;padding:clamp(16px,2vw,26px);
+  background:linear-gradient(180deg,rgba(255,255,255,.05),rgba(255,255,255,.015))}
+.plan.hot{border-color:rgba(226,182,97,.55);background:linear-gradient(180deg,rgba(226,182,97,.10),rgba(255,255,255,.02))}
+.tag{font-family:var(--sans);font-size:clamp(10px,1vw,12.5px);letter-spacing:.16em;color:var(--gold);font-weight:600}
+.plan .price{font-size:clamp(28px,3.6vw,52px);font-weight:700;line-height:1.05;color:var(--ink);margin:8px 0 14px;font-style:italic}
+.plan.hot .price{color:var(--gold)}
+.pl{list-style:none;display:flex;flex-direction:column;gap:8px}
+.pl li{font-size:clamp(12px,1.14vw,15.5px);color:var(--mute);padding-left:18px;position:relative;line-height:1.5}
+.pl li:before{content:"";position:absolute;left:0;top:.55em;width:6px;height:6px;border-radius:50%;background:var(--gold)}
+.pl li b{color:var(--ink)}
+
+/* ---------- S9 AI TEAM ---------- */
+.val{margin-top:14px;font-size:clamp(12px,1.15vw,15.5px);color:var(--mute);border-top:1px solid var(--line2);padding-top:12px}
+.val b{color:var(--gold)}
+
+/* ---------- S10 STEPS ---------- */
+.steps{display:grid;grid-template-columns:repeat(2,1fr);gap:clamp(10px,1.5vw,20px)}
+.st{display:flex;gap:14px;border:1px solid var(--line);border-radius:14px;padding:clamp(12px,1.5vw,18px);background:linear-gradient(180deg,rgba(255,255,255,.04),transparent)}
+.st>b{font-family:var(--sans);font-size:clamp(18px,2.2vw,30px);color:var(--gold);line-height:1;font-weight:700}
+.st h3{font-size:clamp(14px,1.45vw,19px);margin-bottom:4px}
+.st p{font-size:clamp(11px,1.08vw,14.5px);color:var(--mute);line-height:1.55}
+.cta{margin-top:clamp(14px,2.4vh,24px);border:1px solid rgba(226,182,97,.5);border-radius:14px;
+  padding:clamp(12px,1.5vw,18px) clamp(16px,2vw,24px);display:flex;flex-wrap:wrap;align-items:baseline;gap:14px;background:rgba(226,182,97,.08)}
+.cta b{font-size:clamp(16px,1.8vw,24px);color:var(--gold)}
+.cta span{font-size:clamp(11px,1.1vw,14px);color:var(--mute)}
+
+/* ---------- S11 DISCLAIMER ---------- */
+.fine{list-style:none;display:flex;flex-direction:column;gap:clamp(8px,1.4vh,14px);max-width:92ch}
+.fine li{font-size:clamp(12px,1.16vw,15.5px);color:var(--mute);padding-left:16px;position:relative;line-height:1.65}
+.fine li:before{content:"";position:absolute;left:0;top:.62em;width:5px;height:5px;border-radius:50%;background:var(--gold);opacity:.8}
+.end{margin-top:clamp(18px,3.2vh,34px);display:flex;flex-direction:column;gap:6px}
+.end span{font-size:clamp(28px,3.6vw,54px);font-weight:700;color:var(--gold)}
+.end small{font-family:var(--sans);font-size:clamp(9px,.95vw,12px);letter-spacing:.28em;color:var(--dim)}
+
+/* ---------- HUD ---------- */
+.hud{position:fixed;left:0;right:0;bottom:0;z-index:40;display:flex;align-items:center;justify-content:space-between;
+  padding:0 clamp(22px,5.5vw,96px) 16px;font-family:var(--sans);font-size:clamp(9px,.86vw,11px);letter-spacing:.22em;
+  color:rgba(244,241,234,.42);pointer-events:none}
+.hud .brand{text-transform:uppercase}
+.hud .nav{display:flex;align-items:center;gap:10px;pointer-events:auto}
+.hud button{all:unset;cursor:pointer;width:26px;height:26px;border:1px solid var(--line);border-radius:50%;
+  display:flex;align-items:center;justify-content:center;font-size:12px;color:var(--ink);opacity:.7;transition:.2s}
+.hud button:hover{opacity:1;border-color:var(--gold);color:var(--gold)}
+.hud .pn{min-width:54px;text-align:center}
+.progress{position:fixed;top:0;left:0;height:2px;z-index:50;background:linear-gradient(90deg,var(--gold),var(--green));
+  width:calc(var(--p,0)*100%);transition:width .35s ease}
+
+.slide.active .r{animation:rise .62s cubic-bezier(.2,.75,.2,1) both;animation-delay:var(--d,0s)}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.slide.active .r{animation:none}}
+body.static .r{animation:none!important;opacity:1!important;transform:none!important}
+
+@media(max-width:820px){
+  .slide{padding:26px 18px 64px;justify-content:flex-start;overflow-y:auto}
+  .grid3,.grid4,.two,.plans,.levels,.steps{grid-template-columns:1fr}
+  .s1{padding-top:70px}
+  .cover-brand{letter-spacing:.14em}
+  .logo{align-self:flex-start}
+}
+</style>
+</head>
+<body>
+<div class="deck" id="deck">
+  <div class="progress"></div>
+
+  <!-- 1 COVER -->
+  <section class="slide s1 active" id="s1">
+    <div class="cover-brand r">OLYLIFE<b>×</b>JOE 哥團隊<b>×</b>AI LION</div>
+    <div class="cover-kicker r" style="--d:.06s">P90 × OPC</div>
+    <h1 class="r" style="--d:.12s">加盟方案</h1>
+    <div class="cover-rule r" style="--d:.2s"></div>
+    <p class="cover-sub r" style="--d:.26s">產品・制度・培訓・AI 支援<span>一次過齊</span></p>
+    <div class="cover-foot r" style="--d:.36s">FOR PROSPECTIVE PARTNERS　·　2027</div>
+  </section>
+
+  <!-- 2 OPPORTUNITY -->
+  <section class="slide s2" id="s2">
+    <div class="eyebrow r">01 · THE OPPORTUNITY</div>
+    <h2 class="r" style="--d:.05s">你唔使由零開始</h2>
+    <p class="lead r" style="--d:.1s">做直銷最難嘅係：冇產品、冇制度、冇人教。呢三樣，已經有人幫你準備好。</p>
+    <div class="grid3 r" style="--d:.16s">
+      <div class="card"><div class="num">01</div><h3>產品</h3><p>Olylife P90 系列——旗艦健康科技產品線，已經有市場、有定價、有認證。</p></div>
+      <div class="card"><div class="num">02</div><h3>制度</h3><p>一次性買產品即獲經營權；無月費、無年費、無加盟費，亦無重複消費要求。</p></div>
+      <div class="card"><div class="num">03</div><h3>支援</h3><p>Joe 哥團隊 × AI Lion：4 部直銷循環培訓、每月 AI 課程、OPC 22 個 AI 員工幫你做 marketing。</p></div>
+    </div>
+    <p class="after r" style="--d:.24s">你只需要：<b>揀一個 package，開始。</b></p>
+  </section>
+
+  <!-- 3 COMPANY -->
+  <section class="slide s3" id="s3">
+    <div class="eyebrow r">02 · THE COMPANY</div>
+    <h2 class="r">Olylife：公司同產品線，已經有</h2>
+    <div class="two r">
+      <div class="card logo-card">
+        <img class="logo" src="https://joe-deck-assets.vercel.app/oly-logo.png" alt="OlyLife">
+        <p>Olylife 係健康科技公司；<b>P90 系列</b>係旗艦產品線。公司、產品、制度都已經行緊——你唔使由零建立。</p>
+        <p style="margin-top:10px"><b>合作夥伴：Joe 哥團隊（Olylife）</b></p>
+      </div>
+      <div class="card">
+        <div class="num">SELECTED PRODUCTS</div>
+        <ul class="pricelist">
+          <li><span>P90（THz Tera-P90）</span><b>US$1,100 <i>≈ HK$8,635</i></b></li>
+          <li><span>P90+</span><b>US$1,650 <i>≈ HK$12,952.50</i></b></li>
+          <li><span>Vitality Wand</span><b>US$660 <i>≈ HK$5,181</i></b></li>
+          <li><span>Shaken Massager</span><b>US$1,100 <i>≈ HK$8,635</i></b></li>
+          <li><span>Galaxy G1-MAX</span><b>US$550 <i>≈ HK$4,317.50</i></b></li>
+          <li><span>Gel Bundle</span><b>US$550 <i>≈ HK$4,317.50</i></b></li>
+        </ul>
+        <p class="mini">價錢以 Olylife 官方最新公布為準。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4 PRODUCT -->
+  <section class="slide s4" id="s4">
+    <div class="eyebrow r">03 · THE PRODUCT</div>
+    <h2 class="r">P90 系列：主打產品</h2>
+    <div class="two r">
+      <div class="card img-card"><img src="https://joe-deck-assets.vercel.app/p90plus.jpg" alt="OlyLife P90+"></div>
+      <div>
+        <div class="bigprice"><b>P90</b> US$1,100 <i>≈ HK$8,635</i>　｜　<b>P90+</b> US$1,650 <i>≈ HK$12,952.50</i></div>
+        <p class="lead" style="margin:14px 0">太赫茲＋PEMF 足部儀；P90+ 套裝包括主機、三合一磁叉護養儀、射頻面部美容儀。</p>
+        <div class="chips">
+          <span>FDA 註冊資料</span><span>SGS</span><span>CB（IECEE）</span><span>ECM</span><span>IEC 測試報告</span><span>歐盟商標</span>
+        </div>
+        <p class="mini">認證與檢測資料以公司官方文件為準。產品功效及用法以官方說明為準，不構成醫療建議。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5 TESTIMONIALS -->
+  <section class="slide s5" id="s5">
+    <div class="eyebrow r">04 · TESTIMONIALS</div>
+    <h2 class="r">用家點講？</h2>
+    <div class="grid3 r">
+      <div class="card quote"><div class="qm">“</div><p>「踩了半個月，疲勞感沒有了，精神好咗。」</p><div class="who">— P90 用家</div></div>
+      <div class="card quote"><div class="qm">“</div><p>「背部受傷半年，做完覺得輕盈一點。」</p><div class="who">— 21 歲用家</div></div>
+      <div class="card quote"><div class="qm">“</div><p>「以前唔可以蹲，而家可以蹲。」</p><div class="who">— 用家</div></div>
+    </div>
+    <p class="mini r">上述為用家個人分享，並非醫療建議；效果因人而異。Joe 哥團隊有大量真實見證個案。</p>
+  </section>
+
+  <!-- 6 SYSTEM -->
+  <section class="slide s6" id="s6">
+    <div class="eyebrow r">05 · THE SYSTEM</div>
+    <h2 class="r">一次過，唔使月月供</h2>
+    <div class="chips r"><span>無月費</span><span>無年費</span><span>無加盟費</span><span>無重複消費</span></div>
+    <div class="levels r">
+      <div class="lvl"><b>P3</b><span>累計消費 US$1,000</span></div>
+      <div class="lvl"><b>P4</b><span>累計消費 US$2,000</span></div>
+      <div class="lvl"><b>P5</b><span>累計消費 US$6,000</span></div>
+    </div>
+    <p class="after r">一次性買產品即獲經營權。兩個 package 對應 <b>P3／P4</b>；級別唔同，<b>回報可以相差 100%</b>。獎金細節，1:1 講解。</p>
+    <p class="mini r">以上以 Olylife 官方制度為準。</p>
+  </section>
+
+  <!-- 7 PLANS -->
+  <section class="slide s7 tech" id="s7">
+    <div class="eyebrow r">06 · TWO WAYS TO START</div>
+    <h2 class="r">兩個方法，揀一個開始</h2>
+    <div class="plans r">
+      <div class="plan">
+        <span class="tag">入門版</span>
+        <div class="price">HK$13,800</div>
+        <ul class="pl">
+          <li>1 部 <b>P90</b>（US$1,100）</li>
+          <li>直銷級別：<b>P3</b></li>
+          <li>OPC 系統 1 個座位・1 年（價值 HK$3,000）</li>
+          <li>AI 課程 <b>12 堂</b>（價值 HK$3,000）</li>
+          <li>4 部直銷循環課程＋AI／OPC／直銷制度培訓</li>
+        </ul>
+      </div>
+      <div class="plan hot">
+        <span class="tag">主推・完整版</span>
+        <div class="price">HK$28,800</div>
+        <ul class="pl">
+          <li><b>P4 級</b>：產品可自選（累計 US$2,000）</li>
+          <li>直銷級別：<b>P4</b> — 回報可相差 100%</li>
+          <li>OPC 系統 1 個座位・1 年（價值 HK$3,000）</li>
+          <li>AI 課程 <b>24 堂</b>（價值 HK$6,000）</li>
+          <li>4 部直銷循環課程＋AI／OPC／直銷制度培訓</li>
+        </ul>
+      </div>
+    </div>
+    <p class="mini r">一個總價，已包上述全部；付款及簽約：Joe 哥團隊。AI 課程每堂價值 HK$250，可按情況加送。回報並非保證，實際視乎個人銷售及努力。</p>
+  </section>
+
+  <!-- 8 TRAINING -->
+  <section class="slide s8 tech" id="s8">
+    <div class="eyebrow r">07 · THE TRAINING</div>
+    <h2 class="r">你學到嘅，係一套直銷循環</h2>
+    <div class="grid4 r">
+      <div class="card"><div class="num">01</div><h3>NCO 新人起步</h3><p>由零開始，第一日就知做乜。</p></div>
+      <div class="card"><div class="num">02</div><h3>ABC 法則</h3><p>新人一學就識嘅成交法。</p></div>
+      <div class="card"><div class="num">03</div><h3>黃金 48 小時關鍵跟進</h3><p>把握新客最熱嘅 48 小時。</p></div>
+      <div class="card"><div class="num">04</div><h3>十大誤區</h3><p>避開新人最常犯嘅錯。</p></div>
+    </div>
+    <p class="after r">Joe 哥團隊 × AI Lion 自家培訓系統；另包括 <b>AI 應用、OPC 系統操作、直銷制度</b>培訓。</p>
+  </section>
+
+  <!-- 9 AI TEAM -->
+  <section class="slide s9 tech" id="s9">
+    <div class="eyebrow r">08 · YOUR AI TEAM</div>
+    <h2 class="r">加埋 22 個 AI 員工，幫你做 marketing</h2>
+    <div class="two r">
+      <div class="card">
+        <div class="num">OPC 系統</div>
+        <h3>22 個 AI 員工｜10+ 條流水線</h3>
+        <p>四個部門＋總部：內容生產 10、客戶與發佈 3、技術 3、財務 3、總部 3。</p>
+        <div class="chips sm"><span>剪片</span><span>口播</span><span>數字人</span><span>短視頻</span><span>做圖／海報</span><span>PPT</span><span>文案</span><span>群發</span><span>搵客 Email</span><span>報價</span><span>會計</span></div>
+        <div class="val">1 個座位・1 年　價值 <b>HK$3,000</b></div>
+      </div>
+      <div class="card">
+        <div class="num">AI 課程</div>
+        <h3>每月 2 堂・每堂價值 HK$250</h3>
+        <p>教你用 OPC、用最新 AI 工具，同埋 AI 變現相關知識。</p>
+        <ul class="pl">
+          <li>入門版：<b>12 堂</b>（價值 HK$3,000）</li>
+          <li>完整版：<b>24 堂</b>（價值 HK$6,000）</li>
+          <li>用 ticket 上堂；可按情況加送</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 10 NEXT STEP -->
+  <section class="slide s10 tech" id="s10">
+    <div class="eyebrow r">09 · NEXT STEP</div>
+    <h2 class="r">你嘅下一步</h2>
+    <div class="steps r">
+      <div class="st"><b>1</b><div><h3>揀 package</h3><p>HK$13,800 入門版 或 HK$28,800 完整版（P4）。</p></div></div>
+      <div class="st"><b>2</b><div><h3>Joe 哥團隊 1:1</h3><p>揀產品、問清楚獎金／回報細節——呢度先講。</p></div></div>
+      <div class="st"><b>3</b><div><h3>一個總價</h3><p>由 Joe 哥團隊處理付款。</p></div></div>
+      <div class="st"><b>4</b><div><h3>開始</h3><p>開 OPC 帳戶、上 AI 課程、跟住 4 部課程行動。</p></div></div>
+    </div>
+    <div class="cta r"><b>即刻搵 Joe 哥團隊報名</b><span>或聯絡帶你嚟嘅 Joe 哥團隊成員</span></div>
+  </section>
+
+  <!-- 11 DISCLAIMER -->
+  <section class="slide s11 tech" id="s11">
+    <div class="eyebrow r">DISCLAIMER</div>
+    <h2 class="r">詳細內容，以官方同合約為準</h2>
+    <ul class="fine r">
+      <li>本資料只供介紹，不構成任何診療或醫療建議；產品功效、用法以 Olylife 官方資料為準。</li>
+      <li>獎金、級別及回報按 Olylife 官方制度計算；回報並非保證，實際視乎個人銷售及努力。</li>
+      <li>培訓、OPC 系統及 AI 課程由 Joe 哥團隊 × AI Lion 提供，安排以報名時確認為準。</li>
+      <li>價錢、產品組合及贈送內容以最新報價為準。</li>
+    </ul>
+    <div class="end r"><span>多謝</span><small>OLYLIFE × JOE 哥團隊 × AI LION／OPC</small></div>
+  </section>
+</div>
+
+<div class="hud">
+  <div class="brand">OLYLIFE × JOE 哥團隊 × AI LION／OPC</div>
+  <div class="nav">
+    <button id="prev" aria-label="上一頁">←</button>
+    <span class="pn"><span id="pn">01</span> / 11</span>
+    <button id="next" aria-label="下一頁">→</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  if (location.search.indexOf('static') > -1) document.body.classList.add('static');
+  var slides = Array.prototype.slice.call(document.querySelectorAll('.slide'));
+  var n = slides.length, cur = 0;
+  var pn = document.getElementById('pn');
+  var root = document.documentElement;
+
+  function show(i){
+    i = Math.max(0, Math.min(n - 1, i));
+    if (i === cur) return;
+    slides[cur].classList.remove('active');
+    slides[i].classList.add('active');
+    cur = i;
+    pn.textContent = String(i + 1).padStart(2, '0');
+    root.style.setProperty('--p', n > 1 ? i / (n - 1) : 1);
+    if (location.hash !== '#' + (i + 1)) {
+      try { history.replaceState(null, '', '#' + (i + 1)); } catch (e) {}
+    }
+  }
+
+  var start = parseInt(location.hash.slice(1), 10);
+  if (!isNaN(start) && start >= 1) {
+    cur = start - 1;
+    slides.forEach(function(s, k){ s.classList.toggle('active', k === cur); });
+  }
+  pn.textContent = String(cur + 1).padStart(2, '0');
+  root.style.setProperty('--p', n > 1 ? cur / (n - 1) : 1);
+
+  document.addEventListener('keydown', function(e){
+    if (e.key === 'ArrowRight' || e.key === 'ArrowDown' || e.key === 'PageDown' || e.key === ' ') { e.preventDefault(); show(cur + 1); }
+    else if (e.key === 'ArrowLeft' || e.key === 'ArrowUp' || e.key === 'PageUp') { e.preventDefault(); show(cur - 1); }
+    else if (e.key === 'Home') { e.preventDefault(); show(0); }
+    else if (e.key === 'End') { e.preventDefault(); show(n - 1); }
+    else if (e.key === 'f' || e.key === 'F') {
+      if (document.fullscreenElement) document.exitFullscreen();
+      else if (document.documentElement.requestFullscreen) document.documentElement.requestFullscreen().catch(function(){});
+    }
+  });
+
+  document.getElementById('prev').addEventListener('click', function(){ show(cur - 1); });
+  document.getElementById('next').addEventListener('click', function(){ show(cur + 1); });
+
+  document.getElementById('deck').addEventListener('click', function(e){
+    if (e.target.closest('a,button')) return;
+    if (e.clientX > window.innerWidth * 0.5) show(cur + 1); else show(cur - 1);
+  });
+
+  var tx = null;
+  document.addEventListener('touchstart', function(e){ tx = e.touches[0].clientX; }, {passive:true});
+  document.addEventListener('touchend', function(e){
+    if (tx === null) return;
+    var dx = e.changedTouches[0].clientX - tx;
+    if (Math.abs(dx) > 50) show(cur + (dx < 0 ? 1 : -1));
+    tx = null;
+  }, {passive:true});
+
+  var wLock = 0, wAcc = 0;
+  window.addEventListener('wheel', function(e){
+    var now = Date.now();
+    if (now < wLock) return;
+    wAcc += e.deltaY;
+    if (Math.abs(wAcc) > 80) {
+      show(cur + (wAcc > 0 ? 1 : -1));
+      wAcc = 0;
+      wLock = now + 700;
+    }
+  }, {passive:true});
+
+  window.addEventListener('hashchange', function(){
+    var v = parseInt(location.hash.slice(1), 10);
+    if (!isNaN(v) && v >= 1) show(v - 1);
+  });
+})();
+</script>
+</body>
+</html>
