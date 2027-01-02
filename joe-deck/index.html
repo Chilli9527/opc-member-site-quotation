@@ -54,9 +54,9 @@ h2{font-size:clamp(26px,4.2vw,58px);line-height:1.14;font-weight:700;letter-spac
 .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(10px,1.5vw,20px)}
 .grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(10px,1.4vw,18px)}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:clamp(12px,1.8vw,26px);align-items:center}
-.wall{display:grid;grid-template-columns:repeat(6,1fr);grid-template-rows:repeat(2,1fr);gap:8px;height:clamp(190px,38vh,360px);margin-top:10px}
-.wall figure{margin:0;overflow:hidden;border-radius:8px;border:1px solid var(--line);background:#0c1210}
-.wall img{display:block;width:100%;height:100%;object-fit:cover}
+.wall{display:grid;grid-template-columns:repeat(4,1fr);grid-template-rows:repeat(2,1fr);gap:10px;height:clamp(240px,48vh,430px);margin-top:8px}
+.wall figure{margin:0;overflow:hidden;border-radius:10px;border:1px solid var(--line);background:#000;display:flex;align-items:center;justify-content:center}
+.wall img{display:block;max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain}
 .ytgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(10px,1.3vw,16px)}
 .ytc{display:block;text-decoration:none;color:var(--ink);border:1px solid var(--line);border-radius:12px;overflow:hidden;background:rgba(255,255,255,.04);transition:transform .18s,border-color .18s}
 .ytc:hover{transform:translateY(-2px);border-color:rgba(226,182,97,.6)}
@@ -76,6 +76,10 @@ h2{font-size:clamp(26px,4.2vw,58px);line-height:1.14;font-weight:700;letter-spac
 .shots img{display:block;width:100%;height:clamp(64px,12vh,112px);object-fit:cover;object-position:top}
 .shots figcaption{font-family:var(--sans);font-size:clamp(8px,.82vw,10.5px);color:var(--dim);padding:5px 8px;letter-spacing:.03em}
 .side{display:flex;flex-direction:column;gap:12px}
+.opcgrid{display:grid;grid-template-columns:1.25fr .55fr .95fr;gap:clamp(10px,1.4vw,20px);align-items:center}
+.opcshot,.tallshot{margin:0;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#000;display:flex;flex-direction:column}
+.opcshot img,.tallshot img{display:block;width:100%;height:auto;max-height:clamp(300px,58vh,460px);object-fit:contain;background:#000}
+.opcshot figcaption,.tallshot figcaption{font-family:var(--sans);font-size:clamp(8px,.82vw,10.5px);color:var(--dim);padding:5px 8px;letter-spacing:.03em}
 
 /* ---------- COVER ---------- */
 .s1{justify-content:center;align-items:center;text-align:center;padding-left:6vw;padding-right:6vw}
@@ -177,8 +181,9 @@ body.static .r{animation:none!important;opacity:1!important;transform:none!impor
 @media(max-width:820px){
   .slide{padding:26px 18px 64px;justify-content:flex-start;overflow-y:auto}
   .grid3,.grid4,.two,.plans,.levels,.steps,.split{grid-template-columns:1fr}
-  .wall{grid-template-columns:repeat(3,1fr);grid-template-rows:none;height:auto}
-  .wall figure{aspect-ratio:1}
+  .opcgrid{grid-template-columns:1fr}
+  .wall{grid-template-columns:repeat(2,1fr);grid-template-rows:none;height:auto}
+  .wall figure{aspect-ratio:4/3}
   .ytgrid{grid-template-columns:repeat(2,1fr)}
   .s1{padding-top:70px}
   .cover-brand{letter-spacing:.14em}
@@ -266,13 +271,9 @@ body.static .r{animation:none!important;opacity:1!important;transform:none!impor
       <figure><img src="https://joe-deck-assets.vercel.app/case08.jpg" alt="用家分享" loading="lazy"></figure>
       <figure><img src="https://joe-deck-assets.vercel.app/case10.jpg" alt="用家分享" loading="lazy"></figure>
       <figure><img src="https://joe-deck-assets.vercel.app/case12.jpg" alt="用家分享" loading="lazy"></figure>
-      <figure><img src="https://joe-deck-assets.vercel.app/case13.jpg" alt="用家分享" loading="lazy"></figure>
-      <figure><img src="https://joe-deck-assets.vercel.app/case15.jpg" alt="用家分享" loading="lazy"></figure>
-      <figure><img src="https://joe-deck-assets.vercel.app/case16.jpg" alt="用家分享" loading="lazy"></figure>
       <figure><img src="https://joe-deck-assets.vercel.app/case18.jpg" alt="用家分享" loading="lazy"></figure>
       <figure><img src="https://joe-deck-assets.vercel.app/case19.jpg" alt="用家分享" loading="lazy"></figure>
       <figure><img src="https://joe-deck-assets.vercel.app/case20.jpg" alt="用家分享" loading="lazy"></figure>
-      <figure><img src="https://joe-deck-assets.vercel.app/case23.jpg" alt="用家分享" loading="lazy"></figure>
     </div>
     <p class="mini r">以上為用家個人分享，並非醫療建議；效果因人而異。</p>
   </section>
@@ -306,9 +307,75 @@ body.static .r{animation:none!important;opacity:1!important;transform:none!impor
     <p class="mini r">以上以 Olylife 官方制度為準。</p>
   </section>
 
-  <!-- 8 PLANS -->
+  <!-- 8 TRAINING -->
   <section class="slide s8 tech" id="s8">
-    <div class="eyebrow r">07 · TWO WAYS TO START</div>
+    <div class="eyebrow r">07 · THE TRAINING</div>
+    <h2 class="r">你學到嘅，係一套直銷循環</h2>
+    <p class="r" style="font-size:clamp(15px,1.62vw,21px);color:var(--ink);margin-bottom:16px">經過<span style="color:var(--gold)">三萬人團隊</span>印證嘅方法。</p>
+    <div class="grid4 r">
+      <div class="card"><div class="num">01</div><h3>NCO 新人起步</h3><p>由零開始，第一日就知做乜。</p></div>
+      <div class="card"><div class="num">02</div><h3>ABC 法則</h3><p>新人一學就識嘅成交法。</p></div>
+      <div class="card"><div class="num">03</div><h3>黃金 48 小時關鍵跟進</h3><p>把握新客最熱嘅 48 小時。</p></div>
+      <div class="card"><div class="num">04</div><h3>十大誤區</h3><p>避開新人最常犯嘅錯。</p></div>
+    </div>
+    <p class="after r">Joe 哥團隊 × AI Lion 自家培訓系統；另包括 <b>AI 應用、OPC 系統操作、直銷制度</b>培訓。</p>
+  </section>
+
+  <!-- 9 OPC SCREENSHOTS -->
+  <section class="slide s9 tech" id="s9">
+    <div class="eyebrow r">08 · OPC DFY</div>
+    <h2 class="r">OPC 系統：22 個 AI 員工，一個介面</h2>
+    <div class="opcgrid r">
+      <figure class="opcshot"><img src="https://joe-deck-assets.vercel.app/opc-page.jpg" alt="OPC 版面：22 個 AI 員工"><figcaption>OPC 版面：22 個 AI 員工</figcaption></figure>
+      <figure class="tallshot"><img src="https://joe-deck-assets.vercel.app/opc-org.jpg" alt="OPC 架構圖"><figcaption>OPC 架構圖</figcaption></figure>
+      <div class="side">
+        <div class="card">
+          <div class="num">OPC DFY 系統</div>
+          <h3>22 個 AI 員工｜10+ 條流水線</h3>
+          <p>四個部門＋總部：內容生產 10、客戶與發佈 3、技術 3、財務 3、總部 3。</p>
+          <div class="chips sm"><span>剪片</span><span>口播</span><span>數字人</span><span>短視頻</span><span>做圖／海報</span><span>PPT</span><span>文案</span><span>群發</span><span>搵客 Email</span><span>報價</span><span>會計</span></div>
+          <div class="val">1 個座位・1 年　市場價 <b>HK$8,800</b>（包 1 年 support）</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 10 OPC YOUTUBE -->
+  <section class="slide s10 tech" id="s10">
+    <div class="eyebrow r">09 · OPC 介紹片</div>
+    <h2 class="r">睇一次真實操作（4:51）</h2>
+    <div class="split r">
+      <div class="media">
+        <a class="ytbig" href="https://youtu.be/T8NwaAZzMiM" target="_blank" rel="noopener">
+          <img src="https://i.ytimg.com/vi/T8NwaAZzMiM/maxresdefault.jpg" alt="OPC 一人公司 DFY 系統介紹">
+          <span class="ytplay">▶</span>
+          <span class="ytcap">OPC 一人公司 DFY 系統介紹　·　4:51　·　YouTube</span>
+        </a>
+        <p class="mini" style="margin-top:10px">影片連結：<a href="https://youtu.be/T8NwaAZzMiM" target="_blank" rel="noopener" style="color:var(--gold)">https://youtu.be/T8NwaAZzMiM</a></p>
+      </div>
+      <div class="side">
+        <div class="card">
+          <div class="num">AI 課程</div>
+          <h3>每月 2 堂・每堂價值 HK$250</h3>
+          <p>教你用 OPC、用最新 AI 工具，同埋 AI 變現相關知識。</p>
+          <ul class="pl">
+            <li>入門版：<b>12 堂</b>（價值 HK$3,000）</li>
+            <li>完整版：<b>24 堂</b>（價值 HK$6,000）</li>
+            <li>用 ticket 上堂；可按情況加送</li>
+          </ul>
+        </div>
+        <div class="card">
+          <div class="num">OPC DFY</div>
+          <h3>1 個座位・1 年</h3>
+          <p>市場價 <b>HK$8,800</b>，包 1 年 support。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 11 PLANS -->
+  <section class="slide s11 tech" id="s11">
+    <div class="eyebrow r">10 · TWO WAYS TO START</div>
     <h2 class="r">兩個方法，揀一個開始</h2>
     <div class="plans r">
       <div class="plan">
@@ -337,56 +404,9 @@ body.static .r{animation:none!important;opacity:1!important;transform:none!impor
     <p class="mini r">一個總價，已包上述全部；付款及簽約：Joe 哥團隊。AI 課程每堂價值 HK$250，可按情況加送。回報並非保證，實際視乎個人銷售及努力。</p>
   </section>
 
-  <!-- 9 TRAINING -->
-  <section class="slide s9 tech" id="s9">
-    <div class="eyebrow r">08 · THE TRAINING</div>
-    <h2 class="r">你學到嘅，係一套直銷循環</h2>
-    <p class="r" style="font-size:clamp(15px,1.62vw,21px);color:var(--ink);margin-bottom:16px">經過<span style="color:var(--gold)">三萬人團隊</span>印證嘅方法。</p>
-    <div class="grid4 r">
-      <div class="card"><div class="num">01</div><h3>NCO 新人起步</h3><p>由零開始，第一日就知做乜。</p></div>
-      <div class="card"><div class="num">02</div><h3>ABC 法則</h3><p>新人一學就識嘅成交法。</p></div>
-      <div class="card"><div class="num">03</div><h3>黃金 48 小時關鍵跟進</h3><p>把握新客最熱嘅 48 小時。</p></div>
-      <div class="card"><div class="num">04</div><h3>十大誤區</h3><p>避開新人最常犯嘅錯。</p></div>
-    </div>
-    <p class="after r">Joe 哥團隊 × AI Lion 自家培訓系統；另包括 <b>AI 應用、OPC 系統操作、直銷制度</b>培訓。</p>
-  </section>
-
-  <!-- 10 AI TEAM -->
-  <section class="slide s10 tech" id="s10">
-    <div class="eyebrow r">09 · YOUR AI TEAM</div>
-    <h2 class="r">加埋 22 個 AI 員工，幫你做 marketing</h2>
-    <div class="split r">
-      <div class="media">
-        <a class="ytbig" href="https://youtu.be/T8NwaAZzMiM" target="_blank" rel="noopener">
-          <img src="https://i.ytimg.com/vi/T8NwaAZzMiM/maxresdefault.jpg" alt="OPC 一人公司 DFY 系統介紹">
-          <span class="ytplay">▶</span>
-          <span class="ytcap">OPC 一人公司 DFY 系統介紹　·　4:51　·　YouTube</span>
-        </a>
-        <div class="shots">
-          <figure><img src="https://joe-deck-assets.vercel.app/opc-page.jpg" alt="OPC 版面：22 個 AI 員工"><figcaption>OPC 版面：22 個 AI 員工</figcaption></figure>
-          <figure><img src="https://joe-deck-assets.vercel.app/opc-org.jpg" alt="OPC 架構圖"><figcaption>OPC 架構圖</figcaption></figure>
-        </div>
-      </div>
-      <div class="side">
-        <div class="card">
-          <div class="num">OPC DFY 系統</div>
-          <h3>22 個 AI 員工｜10+ 條流水線</h3>
-          <p>四個部門＋總部：內容生產 10、客戶與發佈 3、技術 3、財務 3、總部 3。</p>
-          <div class="chips sm"><span>剪片</span><span>口播</span><span>數字人</span><span>短視頻</span><span>做圖／海報</span><span>PPT</span><span>文案</span><span>群發</span><span>搵客 Email</span><span>報價</span><span>會計</span></div>
-          <div class="val">1 個座位・1 年　市場價 <b>HK$8,800</b>（包 1 年 support）</div>
-        </div>
-        <div class="card">
-          <div class="num">AI 課程</div>
-          <h3>每月 2 堂・每堂價值 HK$250</h3>
-          <p>入門版 12 堂（價值 HK$3,000）；完整版 24 堂（價值 HK$6,000）。用 ticket 上堂，可按情況加送。</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- 11 NEXT STEP -->
-  <section class="slide s11 tech" id="s11">
-    <div class="eyebrow r">10 · NEXT STEP</div>
+  <!-- 12 NEXT STEP -->
+  <section class="slide s12 tech" id="s12">
+    <div class="eyebrow r">11 · NEXT STEP</div>
     <h2 class="r">你嘅下一步</h2>
     <div class="steps r">
       <div class="st"><b>1</b><div><h3>揀 package</h3><p>HK$13,800 入門版 或 HK$28,800 完整版（P4）。</p></div></div>
@@ -397,8 +417,8 @@ body.static .r{animation:none!important;opacity:1!important;transform:none!impor
     <div class="cta r"><b>即刻搵 Joe 哥團隊報名</b><span>或聯絡帶你嚟嘅 Joe 哥團隊成員</span></div>
   </section>
 
-  <!-- 12 DISCLAIMER -->
-  <section class="slide s12 tech" id="s12">
+  <!-- 13 DISCLAIMER -->
+  <section class="slide s13 tech" id="s13">
     <div class="eyebrow r">DISCLAIMER</div>
     <h2 class="r">詳細內容，以官方同合約為準</h2>
     <ul class="fine r">
@@ -415,7 +435,7 @@ body.static .r{animation:none!important;opacity:1!important;transform:none!impor
   <div class="brand">OLYLIFE × JOE 哥團隊 × AI LION／OPC</div>
   <div class="nav">
     <button id="prev" aria-label="上一頁">←</button>
-    <span class="pn"><span id="pn">01</span> / 12</span>
+    <span class="pn"><span id="pn">01</span> / 13</span>
     <button id="next" aria-label="下一頁">→</button>
   </div>
 </div>
