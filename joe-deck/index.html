@@ -77,7 +77,8 @@ h2{font-size:clamp(26px,4.2vw,58px);line-height:1.14;font-weight:700;letter-spac
 .shots figcaption{font-family:var(--sans);font-size:clamp(8px,.82vw,10.5px);color:var(--dim);padding:5px 8px;letter-spacing:.03em}
 .side{display:flex;flex-direction:column;gap:12px}
 .opcgrid{display:grid;grid-template-columns:1.25fr .55fr .95fr;gap:clamp(10px,1.4vw,20px);align-items:center}
-.opcshot,.tallshot{margin:0;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#000;display:flex;flex-direction:column}
+.opcshot,.tallshot{margin:0;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#000;display:flex;flex-direction:column;text-decoration:none;color:var(--ink);cursor:zoom-in;transition:border-color .18s}
+.tallshot:hover{border-color:rgba(226,182,97,.6)}
 .opcshot img,.tallshot img{display:block;width:100%;height:auto;max-height:clamp(300px,58vh,460px);object-fit:contain;background:#000}
 .opcshot figcaption,.tallshot figcaption{font-family:var(--sans);font-size:clamp(8px,.82vw,10.5px);color:var(--dim);padding:5px 8px;letter-spacing:.03em}
 
@@ -213,7 +214,7 @@ body.static .r{animation:none!important;opacity:1!important;transform:none!impor
     <div class="grid3 r" style="--d:.16s">
       <div class="card"><div class="num">01</div><h3>產品</h3><p>Olylife P90 系列——旗艦健康科技產品線，已經有市場、有定價、有認證。</p></div>
       <div class="card"><div class="num">02</div><h3>制度</h3><p>一次性買產品即獲經營權；無月費、無年費、無加盟費，亦無重複消費要求。</p></div>
-      <div class="card"><div class="num">03</div><h3>支援</h3><p>Joe 哥團隊 × AI Lion：4 部直銷循環培訓、每月 AI 課程、OPC 22 個 AI 員工幫你做 marketing。</p></div>
+      <div class="card"><div class="num">03</div><h3>支援</h3><p>Joe 哥團隊 × AI Lion：4 部建立團隊循環培訓、每月 AI 課程、OPC 22 個 AI 員工幫你做 marketing。</p></div>
     </div>
     <p class="after r" style="--d:.24s">你只需要：<b>揀一個 package，開始。</b></p>
   </section>
@@ -310,7 +311,7 @@ body.static .r{animation:none!important;opacity:1!important;transform:none!impor
   <!-- 8 TRAINING -->
   <section class="slide s8 tech" id="s8">
     <div class="eyebrow r">07 · THE TRAINING</div>
-    <h2 class="r">你學到嘅，係一套直銷循環</h2>
+    <h2 class="r">你學到嘅，係一套建立團隊循環</h2>
     <p class="r" style="font-size:clamp(15px,1.62vw,21px);color:var(--ink);margin-bottom:16px">經過<span style="color:var(--gold)">三萬人團隊</span>印證嘅方法。</p>
     <div class="grid4 r">
       <div class="card"><div class="num">01</div><h3>NCO 新人起步</h3><p>由零開始，第一日就知做乜。</p></div>
@@ -327,7 +328,7 @@ body.static .r{animation:none!important;opacity:1!important;transform:none!impor
     <h2 class="r">OPC 系統：22 個 AI 員工，一個介面</h2>
     <div class="opcgrid r">
       <figure class="opcshot"><img src="https://joe-deck-assets.vercel.app/opc-page.jpg" alt="OPC 版面：22 個 AI 員工"><figcaption>OPC 版面：22 個 AI 員工</figcaption></figure>
-      <figure class="tallshot"><img src="https://joe-deck-assets.vercel.app/opc-org.jpg" alt="OPC 架構圖"><figcaption>OPC 架構圖</figcaption></figure>
+      <a class="tallshot" href="https://chilli9527.github.io/pipeline-ppt/opc-org/opc-org-chart.html" target="_blank" rel="noopener" title="撳開完整 OPC 架構圖 HTML"><img src="https://joe-deck-assets.vercel.app/opc-org.jpg" alt="OPC 架構圖"><figcaption>OPC 架構圖　·　撳開完整 HTML ↗</figcaption></a>
       <div class="side">
         <div class="card">
           <div class="num">OPC DFY 系統</div>
@@ -385,7 +386,7 @@ body.static .r{animation:none!important;opacity:1!important;transform:none!impor
           <li>直銷級別：<b>P3</b></li>
           <li>OPC DFY 系統 1 個座位・1 年（價值 HK$8,800，包 1 年 support）</li>
           <li>AI 課程 <b>12 堂</b>（價值 HK$3,000）</li>
-          <li>4 部直銷循環課程＋AI／OPC／直銷制度培訓</li>
+          <li>4 部建立團隊循環課程＋AI／OPC／直銷制度培訓</li>
         </ul>
         <div class="price">HK$13,800</div>
       </div>
@@ -396,7 +397,7 @@ body.static .r{animation:none!important;opacity:1!important;transform:none!impor
           <li>直銷級別：<b>P4</b> — 回報可相差 100%</li>
           <li>OPC DFY 系統 1 個座位・1 年（價值 HK$8,800，包 1 年 support）</li>
           <li>AI 課程 <b>24 堂</b>（價值 HK$6,000）</li>
-          <li>4 部直銷循環課程＋AI／OPC／直銷制度培訓</li>
+          <li>4 部建立團隊循環課程＋AI／OPC／直銷制度培訓</li>
         </ul>
         <div class="price">HK$28,800</div>
       </div>
