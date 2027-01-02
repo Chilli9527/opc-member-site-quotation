@@ -76,6 +76,11 @@ h2{font-size:clamp(26px,4.2vw,58px);line-height:1.14;font-weight:700;letter-spac
 .shots img{display:block;width:100%;height:clamp(64px,12vh,112px);object-fit:cover;object-position:top}
 .shots figcaption{font-family:var(--sans);font-size:clamp(8px,.82vw,10.5px);color:var(--dim);padding:5px 8px;letter-spacing:.03em}
 .side{display:flex;flex-direction:column;gap:12px}
+.tlist{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:8px 30px}
+.tlist li{display:flex;gap:12px;align-items:baseline;border-bottom:1px solid var(--line2);padding:8px 0 9px}
+.tlist .b{font-family:var(--sans);font-size:clamp(9px,.95vw,11px);color:var(--gold);min-width:22px;letter-spacing:.06em;flex:0 0 auto}
+.tlist b{font-size:clamp(13px,1.32vw,18px);color:var(--ink);font-weight:700;flex:0 0 auto}
+.tlist span{font-size:clamp(11px,1.02vw,14px);color:var(--mute);line-height:1.5}
 .opcgrid{display:grid;grid-template-columns:1.25fr .55fr .95fr;gap:clamp(10px,1.4vw,20px);align-items:center}
 .opcshot,.tallshot{margin:0;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#000;display:flex;flex-direction:column;text-decoration:none;color:var(--ink);cursor:zoom-in;transition:border-color .18s}
 .tallshot:hover{border-color:rgba(226,182,97,.6)}
@@ -186,6 +191,7 @@ body.static .r{animation:none!important;opacity:1!important;transform:none!impor
   .wall{grid-template-columns:repeat(2,1fr);grid-template-rows:none;height:auto}
   .wall figure{aspect-ratio:4/3}
   .ytgrid{grid-template-columns:repeat(2,1fr)}
+  .tlist{grid-template-columns:1fr}
   .s1{padding-top:70px}
   .cover-brand{letter-spacing:.14em}
   .logo{align-self:flex-start}
@@ -322,9 +328,31 @@ body.static .r{animation:none!important;opacity:1!important;transform:none!impor
     <p class="after r">Joe 哥團隊 × AI Lion 自家培訓系統；另包括 <b>AI 應用、OPC 系統操作、直銷制度</b>培訓。</p>
   </section>
 
-  <!-- 9 OPC SCREENSHOTS -->
+  <!-- 9 AI CLASS TOPICS -->
   <section class="slide s9 tech" id="s9">
-    <div class="eyebrow r">08 · OPC DFY</div>
+    <div class="eyebrow r">08 · AI CLASS TOPICS</div>
+    <h2 class="r">AI 課堂：會學到嘅 topic</h2>
+    <ul class="tlist r">
+      <li><span class="b">01</span><b>AI 一人公司思維</b><span>由「問 ChatGPT」轉成管理一隊 AI 員工</span></li>
+      <li><span class="b">02</span><b>OPC 系統操作</b><span>22 個 AI 員工、10+ 條流水線，點叫、點驗收</span></li>
+      <li><span class="b">03</span><b>指令（Prompt）心法</b><span>由一句話變一份交付</span></li>
+      <li><span class="b">04</span><b>剪片、口播、字幕</b><span>用 AI 出一條片</span></li>
+      <li><span class="b">05</span><b>做圖／海報／封面</b><span>1:1、9:16 出圖</span></li>
+      <li><span class="b">06</span><b>社交文案</b><span>FB／IG／WhatsApp／Email</span></li>
+      <li><span class="b">07</span><b>PPT 簡報</b><span>產品介紹、一頁紙、講稿</span></li>
+      <li><span class="b">08</span><b>多渠道發佈</b><span>一條片走完各平台</span></li>
+      <li><span class="b">09</span><b>搵客與跟進</b><span>名單、開發信、跟進流程</span></li>
+      <li><span class="b">10</span><b>自動化與數據</b><span>定時／排程、睇成效</span></li>
+      <li><span class="b">11</span><b>數字人／短視頻／YouTube 頻道</b><span>9:16 口播、Shorts、起號出片</span></li>
+      <li><span class="b">12</span><b>AI 變現</b><span>Offer、銷售頁、成交內容</span></li>
+      <li><span class="b">13</span><b>團隊複製</b><span>用 AI 教新人、做培訓</span></li>
+    </ul>
+    <p class="mini r">以上係 AI 課堂會學到嘅 topic；實際日期、時間同堂數安排，喺網站內公佈。</p>
+  </section>
+
+  <!-- 10 OPC SCREENSHOTS -->
+  <section class="slide s10 tech" id="s10">
+    <div class="eyebrow r">09 · OPC DFY</div>
     <h2 class="r">OPC 系統：22 個 AI 員工，一個介面</h2>
     <div class="opcgrid r">
       <figure class="opcshot"><img src="https://joe-deck-assets.vercel.app/opc-page.jpg" alt="OPC 版面：22 個 AI 員工"><figcaption>OPC 版面：22 個 AI 員工</figcaption></figure>
@@ -341,9 +369,9 @@ body.static .r{animation:none!important;opacity:1!important;transform:none!impor
     </div>
   </section>
 
-  <!-- 10 OPC YOUTUBE -->
-  <section class="slide s10 tech" id="s10">
-    <div class="eyebrow r">09 · OPC 介紹片</div>
+  <!-- 11 OPC YOUTUBE -->
+  <section class="slide s11 tech" id="s11">
+    <div class="eyebrow r">10 · OPC 介紹片</div>
     <h2 class="r">睇一次真實操作（4:51）</h2>
     <div class="split r">
       <div class="media">
@@ -374,9 +402,9 @@ body.static .r{animation:none!important;opacity:1!important;transform:none!impor
     </div>
   </section>
 
-  <!-- 11 PLANS -->
-  <section class="slide s11 tech" id="s11">
-    <div class="eyebrow r">10 · TWO WAYS TO START</div>
+  <!-- 12 PLANS -->
+  <section class="slide s12 tech" id="s12">
+    <div class="eyebrow r">11 · TWO WAYS TO START</div>
     <h2 class="r">兩個方法，揀一個開始</h2>
     <div class="plans r">
       <div class="plan">
@@ -405,9 +433,9 @@ body.static .r{animation:none!important;opacity:1!important;transform:none!impor
     <p class="mini r">一個總價，已包上述全部；付款及簽約：Joe 哥團隊。AI 課程每堂價值 HK$250，可按情況加送。回報並非保證，實際視乎個人銷售及努力。</p>
   </section>
 
-  <!-- 12 NEXT STEP -->
-  <section class="slide s12 tech" id="s12">
-    <div class="eyebrow r">11 · NEXT STEP</div>
+  <!-- 13 NEXT STEP -->
+  <section class="slide s13 tech" id="s13">
+    <div class="eyebrow r">12 · NEXT STEP</div>
     <h2 class="r">你嘅下一步</h2>
     <div class="steps r">
       <div class="st"><b>1</b><div><h3>揀 package</h3><p>HK$13,800 入門版 或 HK$28,800 完整版（P4）。</p></div></div>
@@ -418,8 +446,8 @@ body.static .r{animation:none!important;opacity:1!important;transform:none!impor
     <div class="cta r"><b>即刻搵 Joe 哥團隊報名</b><span>或聯絡帶你嚟嘅 Joe 哥團隊成員</span></div>
   </section>
 
-  <!-- 13 DISCLAIMER -->
-  <section class="slide s13 tech" id="s13">
+  <!-- 14 DISCLAIMER -->
+  <section class="slide s14 tech" id="s14">
     <div class="eyebrow r">DISCLAIMER</div>
     <h2 class="r">詳細內容，以官方同合約為準</h2>
     <ul class="fine r">
@@ -436,7 +464,7 @@ body.static .r{animation:none!important;opacity:1!important;transform:none!impor
   <div class="brand">OLYLIFE × JOE 哥團隊 × AI LION／OPC</div>
   <div class="nav">
     <button id="prev" aria-label="上一頁">←</button>
-    <span class="pn"><span id="pn">01</span> / 13</span>
+    <span class="pn"><span id="pn">01</span> / 14</span>
     <button id="next" aria-label="下一頁">→</button>
   </div>
 </div>
